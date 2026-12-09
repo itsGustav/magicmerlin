@@ -748,7 +748,7 @@ impl Tool for MemorySearchTool {
             Err(_) => bm25_score(&query, &chunks, min_score),
         };
 
-        let provider = if scored.first().map_or(false, |(_, _, is_embed)| *is_embed) {
+        let provider = if scored.first().map(|(_, _, is_embed)| *is_embed).unwrap_or(false) {
             "fastembed"
         } else {
             "bm25"

@@ -57,6 +57,8 @@ pub struct QueueStats {
     pub rejected_backpressure: u64,
     /// Number of pops/batches served.
     pub batches_served: u64,
+    /// Number of messages pending for offline replay.
+    pub pending_offline: u64,
 }
 
 /// Queue for inbound messages with debounce collection.

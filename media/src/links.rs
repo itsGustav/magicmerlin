@@ -540,8 +540,10 @@ mod tests {
 
     #[tokio::test]
     async fn cache_stores_and_expires_entries() {
-        let mut config = LinkConfig::default();
-        config.cache_ttl = Duration::from_millis(100);
+        let config = LinkConfig {
+            cache_ttl: Duration::from_millis(100),
+            ..Default::default()
+        };
         let analyzer = LinkAnalyzer::new(config).expect("analyzer build");
 
         let result = analyzer

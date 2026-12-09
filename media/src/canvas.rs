@@ -366,13 +366,15 @@ mod tests {
 
     #[tokio::test]
     async fn evaluate_js_fails_without_node() {
-        let mut config = CanvasConfig::default();
-        config.chrome_binary = "google-chrome".to_string();
+        let config = CanvasConfig {
+            chrome_binary: "google-chrome".to_string(),
+            ..Default::default()
+        };
         let server = CanvasServer::new(config);
 
         let result = server.evaluate_js("1 + 1").await;
         if result.is_err() {
-            assert!(format!("{}", result.err().expect("err")).contains("node"));
+            assert!(result.expect_err("err").to_string().contains("node"));
         }
     }
 }

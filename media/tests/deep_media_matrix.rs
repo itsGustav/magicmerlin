@@ -63,10 +63,12 @@ fn tts_config_matrix_smoke() {
 #[cfg(feature = "media-understanding")]
 #[test]
 fn provider_cost_routing_matrix() {
-    let mut cfg = UnderstandingConfig::default();
-    cfg.openai_api_key = Some("o-key".to_string());
-    cfg.google_api_key = Some("g-key".to_string());
-    cfg.anthropic_api_key = Some("a-key".to_string());
+    let cfg = UnderstandingConfig {
+        openai_api_key: Some("o-key".to_string()),
+        google_api_key: Some("g-key".to_string()),
+        anthropic_api_key: Some("a-key".to_string()),
+        ..Default::default()
+    };
     let client = UnderstandingClient::new(cfg);
 
     for media in [

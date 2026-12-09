@@ -1848,15 +1848,16 @@ fn prompt_assembly_matrix() {
 
     let assembler = SystemPromptAssembler::new(temp.path(), temp.path(), 8000);
 
-    let mut inbound = InboundContext::default();
-    inbound.sender_id = Some("u-1".to_string());
-    inbound.sender_name = Some("Alice".to_string());
-    inbound.chat_type = Some("group".to_string());
-    inbound.reply_to = Some("m-12".to_string());
-    inbound.extra = {
-        let mut extra = BTreeMap::new();
-        extra.insert("thread".to_string(), json!("abc"));
-        extra
+    let inbound = InboundContext {
+        sender_id: Some("u-1".to_string()),
+        sender_name: Some("Alice".to_string()),
+        chat_type: Some("group".to_string()),
+        reply_to: Some("m-12".to_string()),
+        extra: {
+            let mut extra = BTreeMap::new();
+            extra.insert("thread".to_string(), json!("abc"));
+            extra
+        },
     };
 
     let tools = vec![

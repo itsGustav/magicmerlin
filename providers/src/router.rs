@@ -282,6 +282,41 @@ impl ProviderRouter {
         self.metrics.lock().await.clone()
     }
 
+    /// Completes with local-first routing: tries the local provider first,
+    /// then falls back to the specified model chain. When the local provider
+    /// is unreachable, remote providers are attempted as a fallback.
+    pub async fn complete_local_first(
+        &self,
+        request: CompletionRequest,
+        fallbacks: &[String],
+    ) -> Result<CompletionResponse> {
+        // Try the local provider first.
+        if let Ok(response) = self.try_local_provider(&request).await {
+            return Ok(response);
+        }
+
+        // Local provider unreachable — fall back to normal routing chain.
+        self.complete_with_failover(request, fallbacks).await
+    }
+
+    /// Attempts a completion using only the local provider.
+    async fn try_local_provider(&self, request: &CompletionRequest) -> Result<CompletionResponse> {
+        let provider = {
+            let providers = self.providers.read().await;
+            providers
+                .get("local")
+                .cloned()
+                .ok_or_else(|| ProviderError::ProviderNotFound("local".to_string()))?
+        };
+
+        let mut provider_request = request.clone();
+        provider_request.model = "local/local-model".to_string();
+
+        self.apply_request_middleware(&mut provider_request).await;
+
+        self.try_provider("local", provider, provider_request).await
+    }
+
     /// Completes with primary model + failover chain.
     pub async fn complete_with_failover(
         &self,

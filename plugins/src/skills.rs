@@ -2,10 +2,11 @@ use std::collections::BTreeSet;
 use std::env;
 use std::fs;
 use std::path::{Path, PathBuf};
-use std::process::Command;
 
 use anyhow::{Context, Result};
 use serde::{Deserialize, Serialize};
+
+use crate::sandbox::{execute_in_sandbox, SandboxConfig};
 
 /// Skill metadata parsed from `SKILL.md`.
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
@@ -202,26 +203,55 @@ fn escape_xml(input: &str) -> String {
 }
 
 /// Executes a skill script and captures stdout.
+///
+/// The script is run inside the plugin execution sandbox, which restricts the
+/// working directory to the script's parent directory and applies sandbox policy
+/// checks before spawning the child process.
 pub fn execute_skill_script(skill: &Skill, args: &[String]) -> Result<String> {
     let script = skill
         .script
         .as_ref()
         .ok_or_else(|| anyhow::anyhow!("skill {} has no script", skill.name))?;
 
-    let output = Command::new(script)
-        .args(args)
-        .output()
-        .with_context(|| format!("execute {}", script.display()))?;
+    let script_str = script
+        .to_str()
+        .ok_or_else(|| anyhow::anyhow!("skill script path is not valid UTF-8: {}", script.display()))?;
 
-    if !output.status.success() {
+    let config = SandboxConfig {
+        workspace_root: script
+            .parent()
+            .unwrap_or(Path::new("."))
+            .to_path_buf(),
+        ..SandboxConfig::default()
+    };
+
+    let result = execute_in_sandbox(&config, script_str, args)
+        .with_context(|| format!("execute sandboxed {}", script.display()))?;
+
+    if !result.violations.is_empty() {
         return Err(anyhow::anyhow!(
-            "script {} failed with status {}",
+            "sandbox policy violations for {}: {}",
             script.display(),
-            output.status
+            result.violations.join(", ")
         ));
     }
 
-    Ok(String::from_utf8_lossy(&output.stdout).trim().to_string())
+    let status = result.status.ok_or_else(|| {
+        anyhow::anyhow!(
+            "script {} was blocked by sandbox (no exit status)",
+            script.display()
+        )
+    })?;
+
+    if status != 0 {
+        return Err(anyhow::anyhow!(
+            "script {} failed with status {}",
+            script.display(),
+            status
+        ));
+    }
+
+    Ok(result.stdout)
 }
 
 /// Validates environment and binary dependencies for each skill.

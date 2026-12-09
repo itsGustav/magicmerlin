@@ -3,6 +3,7 @@
 pub mod engine;
 pub mod error;
 pub mod heartbeat;
+pub mod offline;
 pub mod queue;
 pub mod registry;
 pub mod session;
@@ -17,6 +18,7 @@ pub use heartbeat::{
     HeartbeatOutcome, HeartbeatRunResult, HeartbeatState, HeartbeatTask,
 };
 pub use queue::{MessageQueue, QueueStats, QueuedMessage};
+pub use offline::OfflineMode;
 pub use registry::{AgentConfig, AgentDescriptor, AgentRegistry, RouteDecision};
 pub use session::{CompactionResult, SessionKey, SessionManager, SessionMetadata, SessionRecord};
 pub use system_prompt::{

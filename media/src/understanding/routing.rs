@@ -115,9 +115,11 @@ mod tests {
     use super::*;
 
     fn client() -> UnderstandingClient {
-        let mut cfg = super::super::UnderstandingConfig::default();
-        cfg.openai_api_key = Some("x".to_string());
-        cfg.google_api_key = Some("y".to_string());
+        let cfg = super::super::UnderstandingConfig {
+            openai_api_key: Some("x".to_string()),
+            google_api_key: Some("y".to_string()),
+            ..Default::default()
+        };
         UnderstandingClient::new(cfg)
     }
 

@@ -1577,7 +1577,7 @@ impl TelegramChannel {
             });
             let wait = global_wait
                 .into_iter()
-                .chain(chat_wait.into_iter())
+                .chain(chat_wait)
                 .max()
                 .unwrap_or_else(|| Duration::from_millis(10));
 

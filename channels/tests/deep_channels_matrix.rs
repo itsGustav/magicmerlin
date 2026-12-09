@@ -24,7 +24,7 @@ fn telegram_escape_smoke() {
 #[test]
 fn framework_split_case_1() {
     let base = "lorem ipsum dolor sit amet 1".repeat(20);
-    let limit = (1 % 40) + 10;
+    let limit = 1 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -33,7 +33,7 @@ fn framework_split_case_1() {
 #[test]
 fn framework_split_case_2() {
     let base = "lorem ipsum dolor sit amet 2".repeat(20);
-    let limit = (2 % 40) + 10;
+    let limit = 2 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -42,7 +42,7 @@ fn framework_split_case_2() {
 #[test]
 fn framework_split_case_3() {
     let base = "lorem ipsum dolor sit amet 3".repeat(20);
-    let limit = (3 % 40) + 10;
+    let limit = 3 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -51,7 +51,7 @@ fn framework_split_case_3() {
 #[test]
 fn framework_split_case_4() {
     let base = "lorem ipsum dolor sit amet 4".repeat(20);
-    let limit = (4 % 40) + 10;
+    let limit = 4 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -60,7 +60,7 @@ fn framework_split_case_4() {
 #[test]
 fn framework_split_case_5() {
     let base = "lorem ipsum dolor sit amet 5".repeat(20);
-    let limit = (5 % 40) + 10;
+    let limit = 5 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -69,7 +69,7 @@ fn framework_split_case_5() {
 #[test]
 fn framework_split_case_6() {
     let base = "lorem ipsum dolor sit amet 6".repeat(20);
-    let limit = (6 % 40) + 10;
+    let limit = 6 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -78,7 +78,7 @@ fn framework_split_case_6() {
 #[test]
 fn framework_split_case_7() {
     let base = "lorem ipsum dolor sit amet 7".repeat(20);
-    let limit = (7 % 40) + 10;
+    let limit = 7 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -87,7 +87,7 @@ fn framework_split_case_7() {
 #[test]
 fn framework_split_case_8() {
     let base = "lorem ipsum dolor sit amet 8".repeat(20);
-    let limit = (8 % 40) + 10;
+    let limit = 8 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -96,7 +96,7 @@ fn framework_split_case_8() {
 #[test]
 fn framework_split_case_9() {
     let base = "lorem ipsum dolor sit amet 9".repeat(20);
-    let limit = (9 % 40) + 10;
+    let limit = 9 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -105,7 +105,7 @@ fn framework_split_case_9() {
 #[test]
 fn framework_split_case_10() {
     let base = "lorem ipsum dolor sit amet 10".repeat(20);
-    let limit = (10 % 40) + 10;
+    let limit = 10 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -114,7 +114,7 @@ fn framework_split_case_10() {
 #[test]
 fn framework_split_case_11() {
     let base = "lorem ipsum dolor sit amet 11".repeat(20);
-    let limit = (11 % 40) + 10;
+    let limit = 11 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -123,7 +123,7 @@ fn framework_split_case_11() {
 #[test]
 fn framework_split_case_12() {
     let base = "lorem ipsum dolor sit amet 12".repeat(20);
-    let limit = (12 % 40) + 10;
+    let limit = 12 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -132,7 +132,7 @@ fn framework_split_case_12() {
 #[test]
 fn framework_split_case_13() {
     let base = "lorem ipsum dolor sit amet 13".repeat(20);
-    let limit = (13 % 40) + 10;
+    let limit = 13 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -141,7 +141,7 @@ fn framework_split_case_13() {
 #[test]
 fn framework_split_case_14() {
     let base = "lorem ipsum dolor sit amet 14".repeat(20);
-    let limit = (14 % 40) + 10;
+    let limit = 14 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -150,7 +150,7 @@ fn framework_split_case_14() {
 #[test]
 fn framework_split_case_15() {
     let base = "lorem ipsum dolor sit amet 15".repeat(20);
-    let limit = (15 % 40) + 10;
+    let limit = 15 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -159,7 +159,7 @@ fn framework_split_case_15() {
 #[test]
 fn framework_split_case_16() {
     let base = "lorem ipsum dolor sit amet 16".repeat(20);
-    let limit = (16 % 40) + 10;
+    let limit = 16 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -168,7 +168,7 @@ fn framework_split_case_16() {
 #[test]
 fn framework_split_case_17() {
     let base = "lorem ipsum dolor sit amet 17".repeat(20);
-    let limit = (17 % 40) + 10;
+    let limit = 17 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -177,7 +177,7 @@ fn framework_split_case_17() {
 #[test]
 fn framework_split_case_18() {
     let base = "lorem ipsum dolor sit amet 18".repeat(20);
-    let limit = (18 % 40) + 10;
+    let limit = 18 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -186,7 +186,7 @@ fn framework_split_case_18() {
 #[test]
 fn framework_split_case_19() {
     let base = "lorem ipsum dolor sit amet 19".repeat(20);
-    let limit = (19 % 40) + 10;
+    let limit = 19 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -195,7 +195,7 @@ fn framework_split_case_19() {
 #[test]
 fn framework_split_case_20() {
     let base = "lorem ipsum dolor sit amet 20".repeat(20);
-    let limit = (20 % 40) + 10;
+    let limit = 20 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -204,7 +204,7 @@ fn framework_split_case_20() {
 #[test]
 fn framework_split_case_21() {
     let base = "lorem ipsum dolor sit amet 21".repeat(20);
-    let limit = (21 % 40) + 10;
+    let limit = 21 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -213,7 +213,7 @@ fn framework_split_case_21() {
 #[test]
 fn framework_split_case_22() {
     let base = "lorem ipsum dolor sit amet 22".repeat(20);
-    let limit = (22 % 40) + 10;
+    let limit = 22 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -222,7 +222,7 @@ fn framework_split_case_22() {
 #[test]
 fn framework_split_case_23() {
     let base = "lorem ipsum dolor sit amet 23".repeat(20);
-    let limit = (23 % 40) + 10;
+    let limit = 23 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -231,7 +231,7 @@ fn framework_split_case_23() {
 #[test]
 fn framework_split_case_24() {
     let base = "lorem ipsum dolor sit amet 24".repeat(20);
-    let limit = (24 % 40) + 10;
+    let limit = 24 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -240,7 +240,7 @@ fn framework_split_case_24() {
 #[test]
 fn framework_split_case_25() {
     let base = "lorem ipsum dolor sit amet 25".repeat(20);
-    let limit = (25 % 40) + 10;
+    let limit = 25 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -249,7 +249,7 @@ fn framework_split_case_25() {
 #[test]
 fn framework_split_case_26() {
     let base = "lorem ipsum dolor sit amet 26".repeat(20);
-    let limit = (26 % 40) + 10;
+    let limit = 26 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -258,7 +258,7 @@ fn framework_split_case_26() {
 #[test]
 fn framework_split_case_27() {
     let base = "lorem ipsum dolor sit amet 27".repeat(20);
-    let limit = (27 % 40) + 10;
+    let limit = 27 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -267,7 +267,7 @@ fn framework_split_case_27() {
 #[test]
 fn framework_split_case_28() {
     let base = "lorem ipsum dolor sit amet 28".repeat(20);
-    let limit = (28 % 40) + 10;
+    let limit = 28 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -276,7 +276,7 @@ fn framework_split_case_28() {
 #[test]
 fn framework_split_case_29() {
     let base = "lorem ipsum dolor sit amet 29".repeat(20);
-    let limit = (29 % 40) + 10;
+    let limit = 29 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -285,7 +285,7 @@ fn framework_split_case_29() {
 #[test]
 fn framework_split_case_30() {
     let base = "lorem ipsum dolor sit amet 30".repeat(20);
-    let limit = (30 % 40) + 10;
+    let limit = 30 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -294,7 +294,7 @@ fn framework_split_case_30() {
 #[test]
 fn framework_split_case_31() {
     let base = "lorem ipsum dolor sit amet 31".repeat(20);
-    let limit = (31 % 40) + 10;
+    let limit = 31 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -303,7 +303,7 @@ fn framework_split_case_31() {
 #[test]
 fn framework_split_case_32() {
     let base = "lorem ipsum dolor sit amet 32".repeat(20);
-    let limit = (32 % 40) + 10;
+    let limit = 32 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -312,7 +312,7 @@ fn framework_split_case_32() {
 #[test]
 fn framework_split_case_33() {
     let base = "lorem ipsum dolor sit amet 33".repeat(20);
-    let limit = (33 % 40) + 10;
+    let limit = 33 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -321,7 +321,7 @@ fn framework_split_case_33() {
 #[test]
 fn framework_split_case_34() {
     let base = "lorem ipsum dolor sit amet 34".repeat(20);
-    let limit = (34 % 40) + 10;
+    let limit = 34 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -330,7 +330,7 @@ fn framework_split_case_34() {
 #[test]
 fn framework_split_case_35() {
     let base = "lorem ipsum dolor sit amet 35".repeat(20);
-    let limit = (35 % 40) + 10;
+    let limit = 35 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -339,7 +339,7 @@ fn framework_split_case_35() {
 #[test]
 fn framework_split_case_36() {
     let base = "lorem ipsum dolor sit amet 36".repeat(20);
-    let limit = (36 % 40) + 10;
+    let limit = 36 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -348,7 +348,7 @@ fn framework_split_case_36() {
 #[test]
 fn framework_split_case_37() {
     let base = "lorem ipsum dolor sit amet 37".repeat(20);
-    let limit = (37 % 40) + 10;
+    let limit = 37 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -357,7 +357,7 @@ fn framework_split_case_37() {
 #[test]
 fn framework_split_case_38() {
     let base = "lorem ipsum dolor sit amet 38".repeat(20);
-    let limit = (38 % 40) + 10;
+    let limit = 38 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -366,7 +366,7 @@ fn framework_split_case_38() {
 #[test]
 fn framework_split_case_39() {
     let base = "lorem ipsum dolor sit amet 39".repeat(20);
-    let limit = (39 % 40) + 10;
+    let limit = 39 + 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -375,7 +375,7 @@ fn framework_split_case_39() {
 #[test]
 fn framework_split_case_40() {
     let base = "lorem ipsum dolor sit amet 40".repeat(20);
-    let limit = (40 % 40) + 10;
+    let limit = 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -735,7 +735,7 @@ fn framework_split_case_79() {
 #[test]
 fn framework_split_case_80() {
     let base = "lorem ipsum dolor sit amet 80".repeat(20);
-    let limit = (80 % 40) + 10;
+    let limit = 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -1095,7 +1095,7 @@ fn framework_split_case_119() {
 #[test]
 fn framework_split_case_120() {
     let base = "lorem ipsum dolor sit amet 120".repeat(20);
-    let limit = (120 % 40) + 10;
+    let limit = 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -1455,7 +1455,7 @@ fn framework_split_case_159() {
 #[test]
 fn framework_split_case_160() {
     let base = "lorem ipsum dolor sit amet 160".repeat(20);
-    let limit = (160 % 40) + 10;
+    let limit = 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -1815,7 +1815,7 @@ fn framework_split_case_199() {
 #[test]
 fn framework_split_case_200() {
     let base = "lorem ipsum dolor sit amet 200".repeat(20);
-    let limit = (200 % 40) + 10;
+    let limit = 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -2175,7 +2175,7 @@ fn framework_split_case_239() {
 #[test]
 fn framework_split_case_240() {
     let base = "lorem ipsum dolor sit amet 240".repeat(20);
-    let limit = (240 % 40) + 10;
+    let limit = 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));
@@ -2535,7 +2535,7 @@ fn framework_split_case_279() {
 #[test]
 fn framework_split_case_280() {
     let base = "lorem ipsum dolor sit amet 280".repeat(20);
-    let limit = (280 % 40) + 10;
+    let limit = 10;
     let chunks = split_text_by_limit(&base, limit);
     assert!(!chunks.is_empty());
     assert!(chunks.iter().all(|chunk| chunk.len() <= limit));

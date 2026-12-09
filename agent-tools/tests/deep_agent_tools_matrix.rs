@@ -1,6 +1,6 @@
 use magicmerlin_agent_tools::{register_default_tools, ProcessManager, ToolContext, ToolRegistry};
-use serde_json::json;
 
+#[allow(dead_code)]
 fn build_ctx() -> ToolContext {
     let temp = tempfile::tempdir().expect("temp");
     let scope = magicmerlin_config::PathScope::dev();

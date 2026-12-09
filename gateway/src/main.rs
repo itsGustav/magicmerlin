@@ -11,22 +11,23 @@ use std::{
 
 use anyhow::{Context, Result};
 use axum::{
-    extract::{Path, Query, State},
-    http::{HeaderMap, StatusCode},
-    response::{Html, IntoResponse},
+    extract::{Path, Query, State, Request},
+    http::{HeaderMap, HeaderValue, StatusCode, header},
+    middleware,
+    response::{Html, IntoResponse, Response},
     routing::{get, post},
     Json, Router,
 };
 use clap::{Parser, Subcommand};
 use magicmerlin_acp::{AcpRuntime, AcpxRequest, AgentHarnessConfig, AgentId};
 use magicmerlin_agent::{
-    AbortSignal, AgentEngine, AgentEngineConfig, InboundContext, SessionKey, SessionManager,
-    ToolExecutionResult, ToolExecutor, ToolSchemaDescriptor,
+    AbortSignal, AgentEngine, AgentEngineConfig, InboundContext, OfflineMode, SessionKey,
+    SessionManager, ToolExecutionResult, ToolExecutor, ToolSchemaDescriptor,
 };
 use magicmerlin_agent_tools::{ProcessManager, ToolContext, ToolRegistry, register_default_tools};
 use magicmerlin_auto_reply::{format_reply, parse_slash_command, Platform, SlashCommand};
 use magicmerlin_channels::{
-    ChannelRegistry, OutboundMessage, Platform as ChannelPlatform,
+    ChannelRegistry, Platform as ChannelPlatform,
 };
 use magicmerlin_compat::{
     providers::{SnapshotBackedProviders, StatusProvider, ToolRegistryProvider},
@@ -1085,6 +1086,7 @@ struct AppState {
     agent_engines: HashMap<String, Arc<AgentEngine>>,
     tool_registry: Arc<ToolRegistry>,
     session_manager: Arc<SessionManager>,
+    offline_mode: Arc<OfflineMode>,
     process_manager: ProcessManager,
     channel_registry: Arc<ChannelRegistry>,
     workspace_dir: PathBuf,
@@ -1259,6 +1261,7 @@ async fn serve_http(
         agent_engines,
         tool_registry,
         session_manager,
+        offline_mode: Arc::new(OfflineMode::default()),
         process_manager,
         channel_registry,
         workspace_dir,
@@ -1426,6 +1429,7 @@ async fn serve_http_with_daemon(
         agent_engines,
         tool_registry,
         session_manager,
+        offline_mode: Arc::new(OfflineMode::default()),
         process_manager,
         channel_registry,
         workspace_dir,
@@ -1458,6 +1462,43 @@ async fn serve_http_with_daemon(
     daemon_handle.abort();
     let _ = service::remove_pid_file(&pid_file);
     Ok(())
+}
+
+async fn version_header_middleware(
+    State(_state): State<AppState>,
+    request: Request,
+    next: middleware::Next,
+) -> Result<Response, StatusCode> {
+    let mut response = next.run(request).await;
+    response
+        .headers_mut()
+        .insert(
+            header::HeaderName::from_static("x-api-version"),
+            HeaderValue::from_static(env!("CARGO_PKG_VERSION")),
+        );
+    Ok(response)
+}
+
+async fn http_metrics(State(state): State<AppState>) -> impl IntoResponse {
+    let uptime_secs = state.started_at.elapsed().as_secs();
+    let version = env!("CARGO_PKG_VERSION");
+    let body = format!(
+        "# HELP gateway_uptime_seconds Gateway uptime in seconds.\n\
+         # TYPE gateway_uptime_seconds counter\n\
+         gateway_uptime_seconds {}\n\
+         # HELP gateway_info Gateway information.\n\
+         # TYPE gateway_info gauge\n\
+         gateway_info{{version=\"{}\"}} 1\n\
+         # HELP gateway_version Gateway version.\n\
+         # TYPE gateway_version gauge\n\
+         gateway_version{{version=\"{}\"}} 1\n",
+        uptime_secs, version, version
+    );
+    (
+        StatusCode::OK,
+        [("content-type", "text/plain; version=0.0.4; charset=utf-8")],
+        body,
+    )
 }
 
 fn build_router(state: AppState) -> Router {
@@ -1537,6 +1578,11 @@ fn build_router(state: AppState) -> Router {
         .route("/security/audit", get(http_security_audit))
         .route("/api/v1/message", post(http_api_message))
         .route("/api/v1/sessions", get(http_api_sessions))
+        .route("/metrics", get(http_metrics))
+        .layer(middleware::from_fn_with_state(
+            state.clone(),
+            version_header_middleware,
+        ))
         .with_state(state)
 }
 
@@ -4386,6 +4432,7 @@ async fn run_agent_turn(
         message: String,
         timeout_seconds: Option<u64>,
         agent: Option<String>,
+        offline: Option<bool>,
     }
 
     let parsed: Params =
@@ -4393,6 +4440,7 @@ async fn run_agent_turn(
     let session_id = parsed.session_id.clone();
     let message = parsed.message.clone();
     let agent_name = parsed.agent.clone().unwrap_or_else(|| "merlin".to_string());
+    let offline_mode = parsed.offline.unwrap_or(false);
 
     // Handle slash commands locally (unchanged)
     if let Some(command) = parse_slash_command(&message) {
@@ -4460,6 +4508,46 @@ async fn run_agent_turn(
         },
     )
     .await;
+
+    // --- Offline mode: local-first agent execution when remote providers are unreachable ---
+    if offline_mode {
+        let session_id_for_run = session_id.clone();
+        let message_for_run = message.clone();
+        let sm = state.session_manager.clone();
+        let offline_mode_arc = state.offline_mode.clone();
+
+        let session_key = SessionKey::agent_main(&agent_name);
+
+        // Upsert gateway session record
+        sessions::upsert_session(
+            &state.db_path,
+            &session_id_for_run,
+            Some("gateway"),
+            "active",
+            Some(&serde_json::json!({ "lastInput": message_for_run })),
+        )
+        .await
+        .map_err(|e| RpcError::Internal(e.to_string()))?;
+
+        let reply = magicmerlin_agent::offline::run_offline_turn(
+            &sm,
+            &session_key,
+            &agent_name,
+            &message_for_run,
+            &offline_mode_arc,
+        )
+        .await
+        .map_err(|e| RpcError::Internal(format!("offline turn: {e}")))?;
+
+        return Ok(
+            serde_json::json!({
+                "ok": true,
+                "reply": reply,
+                "sessionId": session_id,
+                "kind": "offline",
+            }),
+        );
+    }
 
     // --- Real agent loop ---
     let session_id_for_run = session_id.clone();
@@ -6234,6 +6322,7 @@ fn build_channel_registry(config: &magicmerlin_config::Config) -> ChannelRegistr
 }
 
 /// Parse a channel name string into a ChannelPlatform enum variant.
+#[allow(dead_code)]
 fn parse_channel_platform(name: &str) -> Option<ChannelPlatform> {
     match name.to_lowercase().as_str() {
         "telegram" => Some(ChannelPlatform::Telegram),
@@ -6325,6 +6414,7 @@ mod tests {
             agent_engines,
             tool_registry,
             session_manager,
+            offline_mode: Arc::new(OfflineMode::default()),
             process_manager: ProcessManager::new(),
             channel_registry: Arc::new(ChannelRegistry::new()),
             workspace_dir,

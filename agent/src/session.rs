@@ -198,6 +198,15 @@ impl SessionManager {
         })
     }
 
+    /// Loads an existing session for offline mode.
+    ///
+    /// Returns `None` if no session exists yet. Unlike `load_or_create`,
+    /// this does not create a new session — it only loads what is already
+    /// persisted locally, which is appropriate when operating offline.
+    pub fn load_offline(&self, key: SessionKey, agent_name: &str) -> Result<Option<SessionRecord>> {
+        self.load(key, agent_name)
+    }
+
     /// Loads session if it exists.
     pub fn load(&self, key: SessionKey, agent_name: &str) -> Result<Option<SessionRecord>> {
         let conn = self.storage.connection()?;

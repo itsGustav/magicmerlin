@@ -74,9 +74,9 @@ fn retry_policy_case_1() {
 
 #[test]
 fn bearer_parser_case_1() {
-    let good = format!("Bearer tok_1");
-    let lower = format!("bearer tok_1");
-    let bad = format!("Basic tok_1");
+    let good = "Bearer tok_1".to_string();
+    let lower = "bearer tok_1".to_string();
+    let bad = "Basic tok_1".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_1"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_1"));
@@ -116,9 +116,9 @@ fn retry_policy_case_2() {
 
 #[test]
 fn bearer_parser_case_2() {
-    let good = format!("Bearer tok_2");
-    let lower = format!("bearer tok_2");
-    let bad = format!("Basic tok_2");
+    let good = "Bearer tok_2".to_string();
+    let lower = "bearer tok_2".to_string();
+    let bad = "Basic tok_2".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_2"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_2"));
@@ -158,9 +158,9 @@ fn retry_policy_case_3() {
 
 #[test]
 fn bearer_parser_case_3() {
-    let good = format!("Bearer tok_3");
-    let lower = format!("bearer tok_3");
-    let bad = format!("Basic tok_3");
+    let good = "Bearer tok_3".to_string();
+    let lower = "bearer tok_3".to_string();
+    let bad = "Basic tok_3".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_3"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_3"));
@@ -200,9 +200,9 @@ fn retry_policy_case_4() {
 
 #[test]
 fn bearer_parser_case_4() {
-    let good = format!("Bearer tok_4");
-    let lower = format!("bearer tok_4");
-    let bad = format!("Basic tok_4");
+    let good = "Bearer tok_4".to_string();
+    let lower = "bearer tok_4".to_string();
+    let bad = "Basic tok_4".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_4"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_4"));
@@ -242,9 +242,9 @@ fn retry_policy_case_5() {
 
 #[test]
 fn bearer_parser_case_5() {
-    let good = format!("Bearer tok_5");
-    let lower = format!("bearer tok_5");
-    let bad = format!("Basic tok_5");
+    let good = "Bearer tok_5".to_string();
+    let lower = "bearer tok_5".to_string();
+    let bad = "Basic tok_5".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_5"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_5"));
@@ -284,9 +284,9 @@ fn retry_policy_case_6() {
 
 #[test]
 fn bearer_parser_case_6() {
-    let good = format!("Bearer tok_6");
-    let lower = format!("bearer tok_6");
-    let bad = format!("Basic tok_6");
+    let good = "Bearer tok_6".to_string();
+    let lower = "bearer tok_6".to_string();
+    let bad = "Basic tok_6".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_6"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_6"));
@@ -326,9 +326,9 @@ fn retry_policy_case_7() {
 
 #[test]
 fn bearer_parser_case_7() {
-    let good = format!("Bearer tok_7");
-    let lower = format!("bearer tok_7");
-    let bad = format!("Basic tok_7");
+    let good = "Bearer tok_7".to_string();
+    let lower = "bearer tok_7".to_string();
+    let bad = "Basic tok_7".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_7"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_7"));
@@ -368,9 +368,9 @@ fn retry_policy_case_8() {
 
 #[test]
 fn bearer_parser_case_8() {
-    let good = format!("Bearer tok_8");
-    let lower = format!("bearer tok_8");
-    let bad = format!("Basic tok_8");
+    let good = "Bearer tok_8".to_string();
+    let lower = "bearer tok_8".to_string();
+    let bad = "Basic tok_8".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_8"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_8"));
@@ -410,9 +410,9 @@ fn retry_policy_case_9() {
 
 #[test]
 fn bearer_parser_case_9() {
-    let good = format!("Bearer tok_9");
-    let lower = format!("bearer tok_9");
-    let bad = format!("Basic tok_9");
+    let good = "Bearer tok_9".to_string();
+    let lower = "bearer tok_9".to_string();
+    let bad = "Basic tok_9".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_9"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_9"));
@@ -452,9 +452,9 @@ fn retry_policy_case_10() {
 
 #[test]
 fn bearer_parser_case_10() {
-    let good = format!("Bearer tok_10");
-    let lower = format!("bearer tok_10");
-    let bad = format!("Basic tok_10");
+    let good = "Bearer tok_10".to_string();
+    let lower = "bearer tok_10".to_string();
+    let bad = "Basic tok_10".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_10"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_10"));
@@ -494,9 +494,9 @@ fn retry_policy_case_11() {
 
 #[test]
 fn bearer_parser_case_11() {
-    let good = format!("Bearer tok_11");
-    let lower = format!("bearer tok_11");
-    let bad = format!("Basic tok_11");
+    let good = "Bearer tok_11".to_string();
+    let lower = "bearer tok_11".to_string();
+    let bad = "Basic tok_11".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_11"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_11"));
@@ -536,9 +536,9 @@ fn retry_policy_case_12() {
 
 #[test]
 fn bearer_parser_case_12() {
-    let good = format!("Bearer tok_12");
-    let lower = format!("bearer tok_12");
-    let bad = format!("Basic tok_12");
+    let good = "Bearer tok_12".to_string();
+    let lower = "bearer tok_12".to_string();
+    let bad = "Basic tok_12".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_12"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_12"));
@@ -578,9 +578,9 @@ fn retry_policy_case_13() {
 
 #[test]
 fn bearer_parser_case_13() {
-    let good = format!("Bearer tok_13");
-    let lower = format!("bearer tok_13");
-    let bad = format!("Basic tok_13");
+    let good = "Bearer tok_13".to_string();
+    let lower = "bearer tok_13".to_string();
+    let bad = "Basic tok_13".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_13"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_13"));
@@ -620,9 +620,9 @@ fn retry_policy_case_14() {
 
 #[test]
 fn bearer_parser_case_14() {
-    let good = format!("Bearer tok_14");
-    let lower = format!("bearer tok_14");
-    let bad = format!("Basic tok_14");
+    let good = "Bearer tok_14".to_string();
+    let lower = "bearer tok_14".to_string();
+    let bad = "Basic tok_14".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_14"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_14"));
@@ -662,9 +662,9 @@ fn retry_policy_case_15() {
 
 #[test]
 fn bearer_parser_case_15() {
-    let good = format!("Bearer tok_15");
-    let lower = format!("bearer tok_15");
-    let bad = format!("Basic tok_15");
+    let good = "Bearer tok_15".to_string();
+    let lower = "bearer tok_15".to_string();
+    let bad = "Basic tok_15".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_15"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_15"));
@@ -704,9 +704,9 @@ fn retry_policy_case_16() {
 
 #[test]
 fn bearer_parser_case_16() {
-    let good = format!("Bearer tok_16");
-    let lower = format!("bearer tok_16");
-    let bad = format!("Basic tok_16");
+    let good = "Bearer tok_16".to_string();
+    let lower = "bearer tok_16".to_string();
+    let bad = "Basic tok_16".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_16"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_16"));
@@ -746,9 +746,9 @@ fn retry_policy_case_17() {
 
 #[test]
 fn bearer_parser_case_17() {
-    let good = format!("Bearer tok_17");
-    let lower = format!("bearer tok_17");
-    let bad = format!("Basic tok_17");
+    let good = "Bearer tok_17".to_string();
+    let lower = "bearer tok_17".to_string();
+    let bad = "Basic tok_17".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_17"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_17"));
@@ -788,9 +788,9 @@ fn retry_policy_case_18() {
 
 #[test]
 fn bearer_parser_case_18() {
-    let good = format!("Bearer tok_18");
-    let lower = format!("bearer tok_18");
-    let bad = format!("Basic tok_18");
+    let good = "Bearer tok_18".to_string();
+    let lower = "bearer tok_18".to_string();
+    let bad = "Basic tok_18".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_18"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_18"));
@@ -830,9 +830,9 @@ fn retry_policy_case_19() {
 
 #[test]
 fn bearer_parser_case_19() {
-    let good = format!("Bearer tok_19");
-    let lower = format!("bearer tok_19");
-    let bad = format!("Basic tok_19");
+    let good = "Bearer tok_19".to_string();
+    let lower = "bearer tok_19".to_string();
+    let bad = "Basic tok_19".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_19"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_19"));
@@ -872,9 +872,9 @@ fn retry_policy_case_20() {
 
 #[test]
 fn bearer_parser_case_20() {
-    let good = format!("Bearer tok_20");
-    let lower = format!("bearer tok_20");
-    let bad = format!("Basic tok_20");
+    let good = "Bearer tok_20".to_string();
+    let lower = "bearer tok_20".to_string();
+    let bad = "Basic tok_20".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_20"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_20"));
@@ -914,9 +914,9 @@ fn retry_policy_case_21() {
 
 #[test]
 fn bearer_parser_case_21() {
-    let good = format!("Bearer tok_21");
-    let lower = format!("bearer tok_21");
-    let bad = format!("Basic tok_21");
+    let good = "Bearer tok_21".to_string();
+    let lower = "bearer tok_21".to_string();
+    let bad = "Basic tok_21".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_21"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_21"));
@@ -956,9 +956,9 @@ fn retry_policy_case_22() {
 
 #[test]
 fn bearer_parser_case_22() {
-    let good = format!("Bearer tok_22");
-    let lower = format!("bearer tok_22");
-    let bad = format!("Basic tok_22");
+    let good = "Bearer tok_22".to_string();
+    let lower = "bearer tok_22".to_string();
+    let bad = "Basic tok_22".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_22"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_22"));
@@ -998,9 +998,9 @@ fn retry_policy_case_23() {
 
 #[test]
 fn bearer_parser_case_23() {
-    let good = format!("Bearer tok_23");
-    let lower = format!("bearer tok_23");
-    let bad = format!("Basic tok_23");
+    let good = "Bearer tok_23".to_string();
+    let lower = "bearer tok_23".to_string();
+    let bad = "Basic tok_23".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_23"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_23"));
@@ -1040,9 +1040,9 @@ fn retry_policy_case_24() {
 
 #[test]
 fn bearer_parser_case_24() {
-    let good = format!("Bearer tok_24");
-    let lower = format!("bearer tok_24");
-    let bad = format!("Basic tok_24");
+    let good = "Bearer tok_24".to_string();
+    let lower = "bearer tok_24".to_string();
+    let bad = "Basic tok_24".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_24"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_24"));
@@ -1082,9 +1082,9 @@ fn retry_policy_case_25() {
 
 #[test]
 fn bearer_parser_case_25() {
-    let good = format!("Bearer tok_25");
-    let lower = format!("bearer tok_25");
-    let bad = format!("Basic tok_25");
+    let good = "Bearer tok_25".to_string();
+    let lower = "bearer tok_25".to_string();
+    let bad = "Basic tok_25".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_25"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_25"));
@@ -1124,9 +1124,9 @@ fn retry_policy_case_26() {
 
 #[test]
 fn bearer_parser_case_26() {
-    let good = format!("Bearer tok_26");
-    let lower = format!("bearer tok_26");
-    let bad = format!("Basic tok_26");
+    let good = "Bearer tok_26".to_string();
+    let lower = "bearer tok_26".to_string();
+    let bad = "Basic tok_26".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_26"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_26"));
@@ -1166,9 +1166,9 @@ fn retry_policy_case_27() {
 
 #[test]
 fn bearer_parser_case_27() {
-    let good = format!("Bearer tok_27");
-    let lower = format!("bearer tok_27");
-    let bad = format!("Basic tok_27");
+    let good = "Bearer tok_27".to_string();
+    let lower = "bearer tok_27".to_string();
+    let bad = "Basic tok_27".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_27"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_27"));
@@ -1208,9 +1208,9 @@ fn retry_policy_case_28() {
 
 #[test]
 fn bearer_parser_case_28() {
-    let good = format!("Bearer tok_28");
-    let lower = format!("bearer tok_28");
-    let bad = format!("Basic tok_28");
+    let good = "Bearer tok_28".to_string();
+    let lower = "bearer tok_28".to_string();
+    let bad = "Basic tok_28".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_28"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_28"));
@@ -1250,9 +1250,9 @@ fn retry_policy_case_29() {
 
 #[test]
 fn bearer_parser_case_29() {
-    let good = format!("Bearer tok_29");
-    let lower = format!("bearer tok_29");
-    let bad = format!("Basic tok_29");
+    let good = "Bearer tok_29".to_string();
+    let lower = "bearer tok_29".to_string();
+    let bad = "Basic tok_29".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_29"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_29"));
@@ -1292,9 +1292,9 @@ fn retry_policy_case_30() {
 
 #[test]
 fn bearer_parser_case_30() {
-    let good = format!("Bearer tok_30");
-    let lower = format!("bearer tok_30");
-    let bad = format!("Basic tok_30");
+    let good = "Bearer tok_30".to_string();
+    let lower = "bearer tok_30".to_string();
+    let bad = "Basic tok_30".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_30"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_30"));
@@ -1334,9 +1334,9 @@ fn retry_policy_case_31() {
 
 #[test]
 fn bearer_parser_case_31() {
-    let good = format!("Bearer tok_31");
-    let lower = format!("bearer tok_31");
-    let bad = format!("Basic tok_31");
+    let good = "Bearer tok_31".to_string();
+    let lower = "bearer tok_31".to_string();
+    let bad = "Basic tok_31".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_31"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_31"));
@@ -1376,9 +1376,9 @@ fn retry_policy_case_32() {
 
 #[test]
 fn bearer_parser_case_32() {
-    let good = format!("Bearer tok_32");
-    let lower = format!("bearer tok_32");
-    let bad = format!("Basic tok_32");
+    let good = "Bearer tok_32".to_string();
+    let lower = "bearer tok_32".to_string();
+    let bad = "Basic tok_32".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_32"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_32"));
@@ -1418,9 +1418,9 @@ fn retry_policy_case_33() {
 
 #[test]
 fn bearer_parser_case_33() {
-    let good = format!("Bearer tok_33");
-    let lower = format!("bearer tok_33");
-    let bad = format!("Basic tok_33");
+    let good = "Bearer tok_33".to_string();
+    let lower = "bearer tok_33".to_string();
+    let bad = "Basic tok_33".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_33"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_33"));
@@ -1460,9 +1460,9 @@ fn retry_policy_case_34() {
 
 #[test]
 fn bearer_parser_case_34() {
-    let good = format!("Bearer tok_34");
-    let lower = format!("bearer tok_34");
-    let bad = format!("Basic tok_34");
+    let good = "Bearer tok_34".to_string();
+    let lower = "bearer tok_34".to_string();
+    let bad = "Basic tok_34".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_34"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_34"));
@@ -1502,9 +1502,9 @@ fn retry_policy_case_35() {
 
 #[test]
 fn bearer_parser_case_35() {
-    let good = format!("Bearer tok_35");
-    let lower = format!("bearer tok_35");
-    let bad = format!("Basic tok_35");
+    let good = "Bearer tok_35".to_string();
+    let lower = "bearer tok_35".to_string();
+    let bad = "Basic tok_35".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_35"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_35"));
@@ -1544,9 +1544,9 @@ fn retry_policy_case_36() {
 
 #[test]
 fn bearer_parser_case_36() {
-    let good = format!("Bearer tok_36");
-    let lower = format!("bearer tok_36");
-    let bad = format!("Basic tok_36");
+    let good = "Bearer tok_36".to_string();
+    let lower = "bearer tok_36".to_string();
+    let bad = "Basic tok_36".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_36"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_36"));
@@ -1586,9 +1586,9 @@ fn retry_policy_case_37() {
 
 #[test]
 fn bearer_parser_case_37() {
-    let good = format!("Bearer tok_37");
-    let lower = format!("bearer tok_37");
-    let bad = format!("Basic tok_37");
+    let good = "Bearer tok_37".to_string();
+    let lower = "bearer tok_37".to_string();
+    let bad = "Basic tok_37".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_37"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_37"));
@@ -1628,9 +1628,9 @@ fn retry_policy_case_38() {
 
 #[test]
 fn bearer_parser_case_38() {
-    let good = format!("Bearer tok_38");
-    let lower = format!("bearer tok_38");
-    let bad = format!("Basic tok_38");
+    let good = "Bearer tok_38".to_string();
+    let lower = "bearer tok_38".to_string();
+    let bad = "Basic tok_38".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_38"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_38"));
@@ -1670,9 +1670,9 @@ fn retry_policy_case_39() {
 
 #[test]
 fn bearer_parser_case_39() {
-    let good = format!("Bearer tok_39");
-    let lower = format!("bearer tok_39");
-    let bad = format!("Basic tok_39");
+    let good = "Bearer tok_39".to_string();
+    let lower = "bearer tok_39".to_string();
+    let bad = "Basic tok_39".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_39"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_39"));
@@ -1712,9 +1712,9 @@ fn retry_policy_case_40() {
 
 #[test]
 fn bearer_parser_case_40() {
-    let good = format!("Bearer tok_40");
-    let lower = format!("bearer tok_40");
-    let bad = format!("Basic tok_40");
+    let good = "Bearer tok_40".to_string();
+    let lower = "bearer tok_40".to_string();
+    let bad = "Basic tok_40".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_40"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_40"));
@@ -1754,9 +1754,9 @@ fn retry_policy_case_41() {
 
 #[test]
 fn bearer_parser_case_41() {
-    let good = format!("Bearer tok_41");
-    let lower = format!("bearer tok_41");
-    let bad = format!("Basic tok_41");
+    let good = "Bearer tok_41".to_string();
+    let lower = "bearer tok_41".to_string();
+    let bad = "Basic tok_41".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_41"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_41"));
@@ -1796,9 +1796,9 @@ fn retry_policy_case_42() {
 
 #[test]
 fn bearer_parser_case_42() {
-    let good = format!("Bearer tok_42");
-    let lower = format!("bearer tok_42");
-    let bad = format!("Basic tok_42");
+    let good = "Bearer tok_42".to_string();
+    let lower = "bearer tok_42".to_string();
+    let bad = "Basic tok_42".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_42"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_42"));
@@ -1838,9 +1838,9 @@ fn retry_policy_case_43() {
 
 #[test]
 fn bearer_parser_case_43() {
-    let good = format!("Bearer tok_43");
-    let lower = format!("bearer tok_43");
-    let bad = format!("Basic tok_43");
+    let good = "Bearer tok_43".to_string();
+    let lower = "bearer tok_43".to_string();
+    let bad = "Basic tok_43".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_43"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_43"));
@@ -1880,9 +1880,9 @@ fn retry_policy_case_44() {
 
 #[test]
 fn bearer_parser_case_44() {
-    let good = format!("Bearer tok_44");
-    let lower = format!("bearer tok_44");
-    let bad = format!("Basic tok_44");
+    let good = "Bearer tok_44".to_string();
+    let lower = "bearer tok_44".to_string();
+    let bad = "Basic tok_44".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_44"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_44"));
@@ -1922,9 +1922,9 @@ fn retry_policy_case_45() {
 
 #[test]
 fn bearer_parser_case_45() {
-    let good = format!("Bearer tok_45");
-    let lower = format!("bearer tok_45");
-    let bad = format!("Basic tok_45");
+    let good = "Bearer tok_45".to_string();
+    let lower = "bearer tok_45".to_string();
+    let bad = "Basic tok_45".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_45"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_45"));
@@ -1964,9 +1964,9 @@ fn retry_policy_case_46() {
 
 #[test]
 fn bearer_parser_case_46() {
-    let good = format!("Bearer tok_46");
-    let lower = format!("bearer tok_46");
-    let bad = format!("Basic tok_46");
+    let good = "Bearer tok_46".to_string();
+    let lower = "bearer tok_46".to_string();
+    let bad = "Basic tok_46".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_46"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_46"));
@@ -2006,9 +2006,9 @@ fn retry_policy_case_47() {
 
 #[test]
 fn bearer_parser_case_47() {
-    let good = format!("Bearer tok_47");
-    let lower = format!("bearer tok_47");
-    let bad = format!("Basic tok_47");
+    let good = "Bearer tok_47".to_string();
+    let lower = "bearer tok_47".to_string();
+    let bad = "Basic tok_47".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_47"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_47"));
@@ -2048,9 +2048,9 @@ fn retry_policy_case_48() {
 
 #[test]
 fn bearer_parser_case_48() {
-    let good = format!("Bearer tok_48");
-    let lower = format!("bearer tok_48");
-    let bad = format!("Basic tok_48");
+    let good = "Bearer tok_48".to_string();
+    let lower = "bearer tok_48".to_string();
+    let bad = "Basic tok_48".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_48"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_48"));
@@ -2090,9 +2090,9 @@ fn retry_policy_case_49() {
 
 #[test]
 fn bearer_parser_case_49() {
-    let good = format!("Bearer tok_49");
-    let lower = format!("bearer tok_49");
-    let bad = format!("Basic tok_49");
+    let good = "Bearer tok_49".to_string();
+    let lower = "bearer tok_49".to_string();
+    let bad = "Basic tok_49".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_49"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_49"));
@@ -2132,9 +2132,9 @@ fn retry_policy_case_50() {
 
 #[test]
 fn bearer_parser_case_50() {
-    let good = format!("Bearer tok_50");
-    let lower = format!("bearer tok_50");
-    let bad = format!("Basic tok_50");
+    let good = "Bearer tok_50".to_string();
+    let lower = "bearer tok_50".to_string();
+    let bad = "Basic tok_50".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_50"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_50"));
@@ -2174,9 +2174,9 @@ fn retry_policy_case_51() {
 
 #[test]
 fn bearer_parser_case_51() {
-    let good = format!("Bearer tok_51");
-    let lower = format!("bearer tok_51");
-    let bad = format!("Basic tok_51");
+    let good = "Bearer tok_51".to_string();
+    let lower = "bearer tok_51".to_string();
+    let bad = "Basic tok_51".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_51"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_51"));
@@ -2216,9 +2216,9 @@ fn retry_policy_case_52() {
 
 #[test]
 fn bearer_parser_case_52() {
-    let good = format!("Bearer tok_52");
-    let lower = format!("bearer tok_52");
-    let bad = format!("Basic tok_52");
+    let good = "Bearer tok_52".to_string();
+    let lower = "bearer tok_52".to_string();
+    let bad = "Basic tok_52".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_52"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_52"));
@@ -2258,9 +2258,9 @@ fn retry_policy_case_53() {
 
 #[test]
 fn bearer_parser_case_53() {
-    let good = format!("Bearer tok_53");
-    let lower = format!("bearer tok_53");
-    let bad = format!("Basic tok_53");
+    let good = "Bearer tok_53".to_string();
+    let lower = "bearer tok_53".to_string();
+    let bad = "Basic tok_53".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_53"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_53"));
@@ -2300,9 +2300,9 @@ fn retry_policy_case_54() {
 
 #[test]
 fn bearer_parser_case_54() {
-    let good = format!("Bearer tok_54");
-    let lower = format!("bearer tok_54");
-    let bad = format!("Basic tok_54");
+    let good = "Bearer tok_54".to_string();
+    let lower = "bearer tok_54".to_string();
+    let bad = "Basic tok_54".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_54"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_54"));
@@ -2342,9 +2342,9 @@ fn retry_policy_case_55() {
 
 #[test]
 fn bearer_parser_case_55() {
-    let good = format!("Bearer tok_55");
-    let lower = format!("bearer tok_55");
-    let bad = format!("Basic tok_55");
+    let good = "Bearer tok_55".to_string();
+    let lower = "bearer tok_55".to_string();
+    let bad = "Basic tok_55".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_55"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_55"));
@@ -2384,9 +2384,9 @@ fn retry_policy_case_56() {
 
 #[test]
 fn bearer_parser_case_56() {
-    let good = format!("Bearer tok_56");
-    let lower = format!("bearer tok_56");
-    let bad = format!("Basic tok_56");
+    let good = "Bearer tok_56".to_string();
+    let lower = "bearer tok_56".to_string();
+    let bad = "Basic tok_56".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_56"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_56"));
@@ -2426,9 +2426,9 @@ fn retry_policy_case_57() {
 
 #[test]
 fn bearer_parser_case_57() {
-    let good = format!("Bearer tok_57");
-    let lower = format!("bearer tok_57");
-    let bad = format!("Basic tok_57");
+    let good = "Bearer tok_57".to_string();
+    let lower = "bearer tok_57".to_string();
+    let bad = "Basic tok_57".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_57"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_57"));
@@ -2468,9 +2468,9 @@ fn retry_policy_case_58() {
 
 #[test]
 fn bearer_parser_case_58() {
-    let good = format!("Bearer tok_58");
-    let lower = format!("bearer tok_58");
-    let bad = format!("Basic tok_58");
+    let good = "Bearer tok_58".to_string();
+    let lower = "bearer tok_58".to_string();
+    let bad = "Basic tok_58".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_58"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_58"));
@@ -2510,9 +2510,9 @@ fn retry_policy_case_59() {
 
 #[test]
 fn bearer_parser_case_59() {
-    let good = format!("Bearer tok_59");
-    let lower = format!("bearer tok_59");
-    let bad = format!("Basic tok_59");
+    let good = "Bearer tok_59".to_string();
+    let lower = "bearer tok_59".to_string();
+    let bad = "Basic tok_59".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_59"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_59"));
@@ -2552,9 +2552,9 @@ fn retry_policy_case_60() {
 
 #[test]
 fn bearer_parser_case_60() {
-    let good = format!("Bearer tok_60");
-    let lower = format!("bearer tok_60");
-    let bad = format!("Basic tok_60");
+    let good = "Bearer tok_60".to_string();
+    let lower = "bearer tok_60".to_string();
+    let bad = "Basic tok_60".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_60"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_60"));
@@ -2594,9 +2594,9 @@ fn retry_policy_case_61() {
 
 #[test]
 fn bearer_parser_case_61() {
-    let good = format!("Bearer tok_61");
-    let lower = format!("bearer tok_61");
-    let bad = format!("Basic tok_61");
+    let good = "Bearer tok_61".to_string();
+    let lower = "bearer tok_61".to_string();
+    let bad = "Basic tok_61".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_61"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_61"));
@@ -2636,9 +2636,9 @@ fn retry_policy_case_62() {
 
 #[test]
 fn bearer_parser_case_62() {
-    let good = format!("Bearer tok_62");
-    let lower = format!("bearer tok_62");
-    let bad = format!("Basic tok_62");
+    let good = "Bearer tok_62".to_string();
+    let lower = "bearer tok_62".to_string();
+    let bad = "Basic tok_62".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_62"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_62"));
@@ -2678,9 +2678,9 @@ fn retry_policy_case_63() {
 
 #[test]
 fn bearer_parser_case_63() {
-    let good = format!("Bearer tok_63");
-    let lower = format!("bearer tok_63");
-    let bad = format!("Basic tok_63");
+    let good = "Bearer tok_63".to_string();
+    let lower = "bearer tok_63".to_string();
+    let bad = "Basic tok_63".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_63"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_63"));
@@ -2720,9 +2720,9 @@ fn retry_policy_case_64() {
 
 #[test]
 fn bearer_parser_case_64() {
-    let good = format!("Bearer tok_64");
-    let lower = format!("bearer tok_64");
-    let bad = format!("Basic tok_64");
+    let good = "Bearer tok_64".to_string();
+    let lower = "bearer tok_64".to_string();
+    let bad = "Basic tok_64".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_64"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_64"));
@@ -2762,9 +2762,9 @@ fn retry_policy_case_65() {
 
 #[test]
 fn bearer_parser_case_65() {
-    let good = format!("Bearer tok_65");
-    let lower = format!("bearer tok_65");
-    let bad = format!("Basic tok_65");
+    let good = "Bearer tok_65".to_string();
+    let lower = "bearer tok_65".to_string();
+    let bad = "Basic tok_65".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_65"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_65"));
@@ -2804,9 +2804,9 @@ fn retry_policy_case_66() {
 
 #[test]
 fn bearer_parser_case_66() {
-    let good = format!("Bearer tok_66");
-    let lower = format!("bearer tok_66");
-    let bad = format!("Basic tok_66");
+    let good = "Bearer tok_66".to_string();
+    let lower = "bearer tok_66".to_string();
+    let bad = "Basic tok_66".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_66"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_66"));
@@ -2846,9 +2846,9 @@ fn retry_policy_case_67() {
 
 #[test]
 fn bearer_parser_case_67() {
-    let good = format!("Bearer tok_67");
-    let lower = format!("bearer tok_67");
-    let bad = format!("Basic tok_67");
+    let good = "Bearer tok_67".to_string();
+    let lower = "bearer tok_67".to_string();
+    let bad = "Basic tok_67".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_67"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_67"));
@@ -2888,9 +2888,9 @@ fn retry_policy_case_68() {
 
 #[test]
 fn bearer_parser_case_68() {
-    let good = format!("Bearer tok_68");
-    let lower = format!("bearer tok_68");
-    let bad = format!("Basic tok_68");
+    let good = "Bearer tok_68".to_string();
+    let lower = "bearer tok_68".to_string();
+    let bad = "Basic tok_68".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_68"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_68"));
@@ -2930,9 +2930,9 @@ fn retry_policy_case_69() {
 
 #[test]
 fn bearer_parser_case_69() {
-    let good = format!("Bearer tok_69");
-    let lower = format!("bearer tok_69");
-    let bad = format!("Basic tok_69");
+    let good = "Bearer tok_69".to_string();
+    let lower = "bearer tok_69".to_string();
+    let bad = "Basic tok_69".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_69"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_69"));
@@ -2972,9 +2972,9 @@ fn retry_policy_case_70() {
 
 #[test]
 fn bearer_parser_case_70() {
-    let good = format!("Bearer tok_70");
-    let lower = format!("bearer tok_70");
-    let bad = format!("Basic tok_70");
+    let good = "Bearer tok_70".to_string();
+    let lower = "bearer tok_70".to_string();
+    let bad = "Basic tok_70".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_70"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_70"));
@@ -3014,9 +3014,9 @@ fn retry_policy_case_71() {
 
 #[test]
 fn bearer_parser_case_71() {
-    let good = format!("Bearer tok_71");
-    let lower = format!("bearer tok_71");
-    let bad = format!("Basic tok_71");
+    let good = "Bearer tok_71".to_string();
+    let lower = "bearer tok_71".to_string();
+    let bad = "Basic tok_71".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_71"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_71"));
@@ -3056,9 +3056,9 @@ fn retry_policy_case_72() {
 
 #[test]
 fn bearer_parser_case_72() {
-    let good = format!("Bearer tok_72");
-    let lower = format!("bearer tok_72");
-    let bad = format!("Basic tok_72");
+    let good = "Bearer tok_72".to_string();
+    let lower = "bearer tok_72".to_string();
+    let bad = "Basic tok_72".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_72"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_72"));
@@ -3098,9 +3098,9 @@ fn retry_policy_case_73() {
 
 #[test]
 fn bearer_parser_case_73() {
-    let good = format!("Bearer tok_73");
-    let lower = format!("bearer tok_73");
-    let bad = format!("Basic tok_73");
+    let good = "Bearer tok_73".to_string();
+    let lower = "bearer tok_73".to_string();
+    let bad = "Basic tok_73".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_73"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_73"));
@@ -3140,9 +3140,9 @@ fn retry_policy_case_74() {
 
 #[test]
 fn bearer_parser_case_74() {
-    let good = format!("Bearer tok_74");
-    let lower = format!("bearer tok_74");
-    let bad = format!("Basic tok_74");
+    let good = "Bearer tok_74".to_string();
+    let lower = "bearer tok_74".to_string();
+    let bad = "Basic tok_74".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_74"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_74"));
@@ -3182,9 +3182,9 @@ fn retry_policy_case_75() {
 
 #[test]
 fn bearer_parser_case_75() {
-    let good = format!("Bearer tok_75");
-    let lower = format!("bearer tok_75");
-    let bad = format!("Basic tok_75");
+    let good = "Bearer tok_75".to_string();
+    let lower = "bearer tok_75".to_string();
+    let bad = "Basic tok_75".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_75"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_75"));
@@ -3224,9 +3224,9 @@ fn retry_policy_case_76() {
 
 #[test]
 fn bearer_parser_case_76() {
-    let good = format!("Bearer tok_76");
-    let lower = format!("bearer tok_76");
-    let bad = format!("Basic tok_76");
+    let good = "Bearer tok_76".to_string();
+    let lower = "bearer tok_76".to_string();
+    let bad = "Basic tok_76".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_76"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_76"));
@@ -3266,9 +3266,9 @@ fn retry_policy_case_77() {
 
 #[test]
 fn bearer_parser_case_77() {
-    let good = format!("Bearer tok_77");
-    let lower = format!("bearer tok_77");
-    let bad = format!("Basic tok_77");
+    let good = "Bearer tok_77".to_string();
+    let lower = "bearer tok_77".to_string();
+    let bad = "Basic tok_77".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_77"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_77"));
@@ -3308,9 +3308,9 @@ fn retry_policy_case_78() {
 
 #[test]
 fn bearer_parser_case_78() {
-    let good = format!("Bearer tok_78");
-    let lower = format!("bearer tok_78");
-    let bad = format!("Basic tok_78");
+    let good = "Bearer tok_78".to_string();
+    let lower = "bearer tok_78".to_string();
+    let bad = "Basic tok_78".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_78"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_78"));
@@ -3350,9 +3350,9 @@ fn retry_policy_case_79() {
 
 #[test]
 fn bearer_parser_case_79() {
-    let good = format!("Bearer tok_79");
-    let lower = format!("bearer tok_79");
-    let bad = format!("Basic tok_79");
+    let good = "Bearer tok_79".to_string();
+    let lower = "bearer tok_79".to_string();
+    let bad = "Basic tok_79".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_79"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_79"));
@@ -3392,9 +3392,9 @@ fn retry_policy_case_80() {
 
 #[test]
 fn bearer_parser_case_80() {
-    let good = format!("Bearer tok_80");
-    let lower = format!("bearer tok_80");
-    let bad = format!("Basic tok_80");
+    let good = "Bearer tok_80".to_string();
+    let lower = "bearer tok_80".to_string();
+    let bad = "Basic tok_80".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_80"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_80"));
@@ -3434,9 +3434,9 @@ fn retry_policy_case_81() {
 
 #[test]
 fn bearer_parser_case_81() {
-    let good = format!("Bearer tok_81");
-    let lower = format!("bearer tok_81");
-    let bad = format!("Basic tok_81");
+    let good = "Bearer tok_81".to_string();
+    let lower = "bearer tok_81".to_string();
+    let bad = "Basic tok_81".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_81"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_81"));
@@ -3476,9 +3476,9 @@ fn retry_policy_case_82() {
 
 #[test]
 fn bearer_parser_case_82() {
-    let good = format!("Bearer tok_82");
-    let lower = format!("bearer tok_82");
-    let bad = format!("Basic tok_82");
+    let good = "Bearer tok_82".to_string();
+    let lower = "bearer tok_82".to_string();
+    let bad = "Basic tok_82".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_82"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_82"));
@@ -3518,9 +3518,9 @@ fn retry_policy_case_83() {
 
 #[test]
 fn bearer_parser_case_83() {
-    let good = format!("Bearer tok_83");
-    let lower = format!("bearer tok_83");
-    let bad = format!("Basic tok_83");
+    let good = "Bearer tok_83".to_string();
+    let lower = "bearer tok_83".to_string();
+    let bad = "Basic tok_83".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_83"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_83"));
@@ -3560,9 +3560,9 @@ fn retry_policy_case_84() {
 
 #[test]
 fn bearer_parser_case_84() {
-    let good = format!("Bearer tok_84");
-    let lower = format!("bearer tok_84");
-    let bad = format!("Basic tok_84");
+    let good = "Bearer tok_84".to_string();
+    let lower = "bearer tok_84".to_string();
+    let bad = "Basic tok_84".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_84"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_84"));
@@ -3602,9 +3602,9 @@ fn retry_policy_case_85() {
 
 #[test]
 fn bearer_parser_case_85() {
-    let good = format!("Bearer tok_85");
-    let lower = format!("bearer tok_85");
-    let bad = format!("Basic tok_85");
+    let good = "Bearer tok_85".to_string();
+    let lower = "bearer tok_85".to_string();
+    let bad = "Basic tok_85".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_85"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_85"));
@@ -3644,9 +3644,9 @@ fn retry_policy_case_86() {
 
 #[test]
 fn bearer_parser_case_86() {
-    let good = format!("Bearer tok_86");
-    let lower = format!("bearer tok_86");
-    let bad = format!("Basic tok_86");
+    let good = "Bearer tok_86".to_string();
+    let lower = "bearer tok_86".to_string();
+    let bad = "Basic tok_86".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_86"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_86"));
@@ -3686,9 +3686,9 @@ fn retry_policy_case_87() {
 
 #[test]
 fn bearer_parser_case_87() {
-    let good = format!("Bearer tok_87");
-    let lower = format!("bearer tok_87");
-    let bad = format!("Basic tok_87");
+    let good = "Bearer tok_87".to_string();
+    let lower = "bearer tok_87".to_string();
+    let bad = "Basic tok_87".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_87"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_87"));
@@ -3728,9 +3728,9 @@ fn retry_policy_case_88() {
 
 #[test]
 fn bearer_parser_case_88() {
-    let good = format!("Bearer tok_88");
-    let lower = format!("bearer tok_88");
-    let bad = format!("Basic tok_88");
+    let good = "Bearer tok_88".to_string();
+    let lower = "bearer tok_88".to_string();
+    let bad = "Basic tok_88".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_88"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_88"));
@@ -3770,9 +3770,9 @@ fn retry_policy_case_89() {
 
 #[test]
 fn bearer_parser_case_89() {
-    let good = format!("Bearer tok_89");
-    let lower = format!("bearer tok_89");
-    let bad = format!("Basic tok_89");
+    let good = "Bearer tok_89".to_string();
+    let lower = "bearer tok_89".to_string();
+    let bad = "Basic tok_89".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_89"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_89"));
@@ -3812,9 +3812,9 @@ fn retry_policy_case_90() {
 
 #[test]
 fn bearer_parser_case_90() {
-    let good = format!("Bearer tok_90");
-    let lower = format!("bearer tok_90");
-    let bad = format!("Basic tok_90");
+    let good = "Bearer tok_90".to_string();
+    let lower = "bearer tok_90".to_string();
+    let bad = "Basic tok_90".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_90"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_90"));
@@ -3854,9 +3854,9 @@ fn retry_policy_case_91() {
 
 #[test]
 fn bearer_parser_case_91() {
-    let good = format!("Bearer tok_91");
-    let lower = format!("bearer tok_91");
-    let bad = format!("Basic tok_91");
+    let good = "Bearer tok_91".to_string();
+    let lower = "bearer tok_91".to_string();
+    let bad = "Basic tok_91".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_91"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_91"));
@@ -3896,9 +3896,9 @@ fn retry_policy_case_92() {
 
 #[test]
 fn bearer_parser_case_92() {
-    let good = format!("Bearer tok_92");
-    let lower = format!("bearer tok_92");
-    let bad = format!("Basic tok_92");
+    let good = "Bearer tok_92".to_string();
+    let lower = "bearer tok_92".to_string();
+    let bad = "Basic tok_92".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_92"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_92"));
@@ -3938,9 +3938,9 @@ fn retry_policy_case_93() {
 
 #[test]
 fn bearer_parser_case_93() {
-    let good = format!("Bearer tok_93");
-    let lower = format!("bearer tok_93");
-    let bad = format!("Basic tok_93");
+    let good = "Bearer tok_93".to_string();
+    let lower = "bearer tok_93".to_string();
+    let bad = "Basic tok_93".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_93"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_93"));
@@ -3980,9 +3980,9 @@ fn retry_policy_case_94() {
 
 #[test]
 fn bearer_parser_case_94() {
-    let good = format!("Bearer tok_94");
-    let lower = format!("bearer tok_94");
-    let bad = format!("Basic tok_94");
+    let good = "Bearer tok_94".to_string();
+    let lower = "bearer tok_94".to_string();
+    let bad = "Basic tok_94".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_94"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_94"));
@@ -4022,9 +4022,9 @@ fn retry_policy_case_95() {
 
 #[test]
 fn bearer_parser_case_95() {
-    let good = format!("Bearer tok_95");
-    let lower = format!("bearer tok_95");
-    let bad = format!("Basic tok_95");
+    let good = "Bearer tok_95".to_string();
+    let lower = "bearer tok_95".to_string();
+    let bad = "Basic tok_95".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_95"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_95"));
@@ -4064,9 +4064,9 @@ fn retry_policy_case_96() {
 
 #[test]
 fn bearer_parser_case_96() {
-    let good = format!("Bearer tok_96");
-    let lower = format!("bearer tok_96");
-    let bad = format!("Basic tok_96");
+    let good = "Bearer tok_96".to_string();
+    let lower = "bearer tok_96".to_string();
+    let bad = "Basic tok_96".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_96"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_96"));
@@ -4106,9 +4106,9 @@ fn retry_policy_case_97() {
 
 #[test]
 fn bearer_parser_case_97() {
-    let good = format!("Bearer tok_97");
-    let lower = format!("bearer tok_97");
-    let bad = format!("Basic tok_97");
+    let good = "Bearer tok_97".to_string();
+    let lower = "bearer tok_97".to_string();
+    let bad = "Basic tok_97".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_97"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_97"));
@@ -4148,9 +4148,9 @@ fn retry_policy_case_98() {
 
 #[test]
 fn bearer_parser_case_98() {
-    let good = format!("Bearer tok_98");
-    let lower = format!("bearer tok_98");
-    let bad = format!("Basic tok_98");
+    let good = "Bearer tok_98".to_string();
+    let lower = "bearer tok_98".to_string();
+    let bad = "Basic tok_98".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_98"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_98"));
@@ -4190,9 +4190,9 @@ fn retry_policy_case_99() {
 
 #[test]
 fn bearer_parser_case_99() {
-    let good = format!("Bearer tok_99");
-    let lower = format!("bearer tok_99");
-    let bad = format!("Basic tok_99");
+    let good = "Bearer tok_99".to_string();
+    let lower = "bearer tok_99".to_string();
+    let bad = "Basic tok_99".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_99"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_99"));
@@ -4232,9 +4232,9 @@ fn retry_policy_case_100() {
 
 #[test]
 fn bearer_parser_case_100() {
-    let good = format!("Bearer tok_100");
-    let lower = format!("bearer tok_100");
-    let bad = format!("Basic tok_100");
+    let good = "Bearer tok_100".to_string();
+    let lower = "bearer tok_100".to_string();
+    let bad = "Basic tok_100".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_100"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_100"));
@@ -4274,9 +4274,9 @@ fn retry_policy_case_101() {
 
 #[test]
 fn bearer_parser_case_101() {
-    let good = format!("Bearer tok_101");
-    let lower = format!("bearer tok_101");
-    let bad = format!("Basic tok_101");
+    let good = "Bearer tok_101".to_string();
+    let lower = "bearer tok_101".to_string();
+    let bad = "Basic tok_101".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_101"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_101"));
@@ -4316,9 +4316,9 @@ fn retry_policy_case_102() {
 
 #[test]
 fn bearer_parser_case_102() {
-    let good = format!("Bearer tok_102");
-    let lower = format!("bearer tok_102");
-    let bad = format!("Basic tok_102");
+    let good = "Bearer tok_102".to_string();
+    let lower = "bearer tok_102".to_string();
+    let bad = "Basic tok_102".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_102"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_102"));
@@ -4358,9 +4358,9 @@ fn retry_policy_case_103() {
 
 #[test]
 fn bearer_parser_case_103() {
-    let good = format!("Bearer tok_103");
-    let lower = format!("bearer tok_103");
-    let bad = format!("Basic tok_103");
+    let good = "Bearer tok_103".to_string();
+    let lower = "bearer tok_103".to_string();
+    let bad = "Basic tok_103".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_103"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_103"));
@@ -4400,9 +4400,9 @@ fn retry_policy_case_104() {
 
 #[test]
 fn bearer_parser_case_104() {
-    let good = format!("Bearer tok_104");
-    let lower = format!("bearer tok_104");
-    let bad = format!("Basic tok_104");
+    let good = "Bearer tok_104".to_string();
+    let lower = "bearer tok_104".to_string();
+    let bad = "Basic tok_104".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_104"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_104"));
@@ -4442,9 +4442,9 @@ fn retry_policy_case_105() {
 
 #[test]
 fn bearer_parser_case_105() {
-    let good = format!("Bearer tok_105");
-    let lower = format!("bearer tok_105");
-    let bad = format!("Basic tok_105");
+    let good = "Bearer tok_105".to_string();
+    let lower = "bearer tok_105".to_string();
+    let bad = "Basic tok_105".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_105"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_105"));
@@ -4484,9 +4484,9 @@ fn retry_policy_case_106() {
 
 #[test]
 fn bearer_parser_case_106() {
-    let good = format!("Bearer tok_106");
-    let lower = format!("bearer tok_106");
-    let bad = format!("Basic tok_106");
+    let good = "Bearer tok_106".to_string();
+    let lower = "bearer tok_106".to_string();
+    let bad = "Basic tok_106".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_106"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_106"));
@@ -4526,9 +4526,9 @@ fn retry_policy_case_107() {
 
 #[test]
 fn bearer_parser_case_107() {
-    let good = format!("Bearer tok_107");
-    let lower = format!("bearer tok_107");
-    let bad = format!("Basic tok_107");
+    let good = "Bearer tok_107".to_string();
+    let lower = "bearer tok_107".to_string();
+    let bad = "Basic tok_107".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_107"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_107"));
@@ -4568,9 +4568,9 @@ fn retry_policy_case_108() {
 
 #[test]
 fn bearer_parser_case_108() {
-    let good = format!("Bearer tok_108");
-    let lower = format!("bearer tok_108");
-    let bad = format!("Basic tok_108");
+    let good = "Bearer tok_108".to_string();
+    let lower = "bearer tok_108".to_string();
+    let bad = "Basic tok_108".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_108"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_108"));
@@ -4610,9 +4610,9 @@ fn retry_policy_case_109() {
 
 #[test]
 fn bearer_parser_case_109() {
-    let good = format!("Bearer tok_109");
-    let lower = format!("bearer tok_109");
-    let bad = format!("Basic tok_109");
+    let good = "Bearer tok_109".to_string();
+    let lower = "bearer tok_109".to_string();
+    let bad = "Basic tok_109".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_109"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_109"));
@@ -4652,9 +4652,9 @@ fn retry_policy_case_110() {
 
 #[test]
 fn bearer_parser_case_110() {
-    let good = format!("Bearer tok_110");
-    let lower = format!("bearer tok_110");
-    let bad = format!("Basic tok_110");
+    let good = "Bearer tok_110".to_string();
+    let lower = "bearer tok_110".to_string();
+    let bad = "Basic tok_110".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_110"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_110"));
@@ -4694,9 +4694,9 @@ fn retry_policy_case_111() {
 
 #[test]
 fn bearer_parser_case_111() {
-    let good = format!("Bearer tok_111");
-    let lower = format!("bearer tok_111");
-    let bad = format!("Basic tok_111");
+    let good = "Bearer tok_111".to_string();
+    let lower = "bearer tok_111".to_string();
+    let bad = "Basic tok_111".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_111"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_111"));
@@ -4736,9 +4736,9 @@ fn retry_policy_case_112() {
 
 #[test]
 fn bearer_parser_case_112() {
-    let good = format!("Bearer tok_112");
-    let lower = format!("bearer tok_112");
-    let bad = format!("Basic tok_112");
+    let good = "Bearer tok_112".to_string();
+    let lower = "bearer tok_112".to_string();
+    let bad = "Basic tok_112".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_112"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_112"));
@@ -4778,9 +4778,9 @@ fn retry_policy_case_113() {
 
 #[test]
 fn bearer_parser_case_113() {
-    let good = format!("Bearer tok_113");
-    let lower = format!("bearer tok_113");
-    let bad = format!("Basic tok_113");
+    let good = "Bearer tok_113".to_string();
+    let lower = "bearer tok_113".to_string();
+    let bad = "Basic tok_113".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_113"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_113"));
@@ -4820,9 +4820,9 @@ fn retry_policy_case_114() {
 
 #[test]
 fn bearer_parser_case_114() {
-    let good = format!("Bearer tok_114");
-    let lower = format!("bearer tok_114");
-    let bad = format!("Basic tok_114");
+    let good = "Bearer tok_114".to_string();
+    let lower = "bearer tok_114".to_string();
+    let bad = "Basic tok_114".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_114"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_114"));
@@ -4862,9 +4862,9 @@ fn retry_policy_case_115() {
 
 #[test]
 fn bearer_parser_case_115() {
-    let good = format!("Bearer tok_115");
-    let lower = format!("bearer tok_115");
-    let bad = format!("Basic tok_115");
+    let good = "Bearer tok_115".to_string();
+    let lower = "bearer tok_115".to_string();
+    let bad = "Basic tok_115".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_115"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_115"));
@@ -4904,9 +4904,9 @@ fn retry_policy_case_116() {
 
 #[test]
 fn bearer_parser_case_116() {
-    let good = format!("Bearer tok_116");
-    let lower = format!("bearer tok_116");
-    let bad = format!("Basic tok_116");
+    let good = "Bearer tok_116".to_string();
+    let lower = "bearer tok_116".to_string();
+    let bad = "Basic tok_116".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_116"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_116"));
@@ -4946,9 +4946,9 @@ fn retry_policy_case_117() {
 
 #[test]
 fn bearer_parser_case_117() {
-    let good = format!("Bearer tok_117");
-    let lower = format!("bearer tok_117");
-    let bad = format!("Basic tok_117");
+    let good = "Bearer tok_117".to_string();
+    let lower = "bearer tok_117".to_string();
+    let bad = "Basic tok_117".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_117"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_117"));
@@ -4988,9 +4988,9 @@ fn retry_policy_case_118() {
 
 #[test]
 fn bearer_parser_case_118() {
-    let good = format!("Bearer tok_118");
-    let lower = format!("bearer tok_118");
-    let bad = format!("Basic tok_118");
+    let good = "Bearer tok_118".to_string();
+    let lower = "bearer tok_118".to_string();
+    let bad = "Basic tok_118".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_118"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_118"));
@@ -5030,9 +5030,9 @@ fn retry_policy_case_119() {
 
 #[test]
 fn bearer_parser_case_119() {
-    let good = format!("Bearer tok_119");
-    let lower = format!("bearer tok_119");
-    let bad = format!("Basic tok_119");
+    let good = "Bearer tok_119".to_string();
+    let lower = "bearer tok_119".to_string();
+    let bad = "Basic tok_119".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_119"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_119"));
@@ -5072,9 +5072,9 @@ fn retry_policy_case_120() {
 
 #[test]
 fn bearer_parser_case_120() {
-    let good = format!("Bearer tok_120");
-    let lower = format!("bearer tok_120");
-    let bad = format!("Basic tok_120");
+    let good = "Bearer tok_120".to_string();
+    let lower = "bearer tok_120".to_string();
+    let bad = "Basic tok_120".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_120"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_120"));
@@ -5114,9 +5114,9 @@ fn retry_policy_case_121() {
 
 #[test]
 fn bearer_parser_case_121() {
-    let good = format!("Bearer tok_121");
-    let lower = format!("bearer tok_121");
-    let bad = format!("Basic tok_121");
+    let good = "Bearer tok_121".to_string();
+    let lower = "bearer tok_121".to_string();
+    let bad = "Basic tok_121".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_121"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_121"));
@@ -5156,9 +5156,9 @@ fn retry_policy_case_122() {
 
 #[test]
 fn bearer_parser_case_122() {
-    let good = format!("Bearer tok_122");
-    let lower = format!("bearer tok_122");
-    let bad = format!("Basic tok_122");
+    let good = "Bearer tok_122".to_string();
+    let lower = "bearer tok_122".to_string();
+    let bad = "Basic tok_122".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_122"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_122"));
@@ -5198,9 +5198,9 @@ fn retry_policy_case_123() {
 
 #[test]
 fn bearer_parser_case_123() {
-    let good = format!("Bearer tok_123");
-    let lower = format!("bearer tok_123");
-    let bad = format!("Basic tok_123");
+    let good = "Bearer tok_123".to_string();
+    let lower = "bearer tok_123".to_string();
+    let bad = "Basic tok_123".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_123"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_123"));
@@ -5240,9 +5240,9 @@ fn retry_policy_case_124() {
 
 #[test]
 fn bearer_parser_case_124() {
-    let good = format!("Bearer tok_124");
-    let lower = format!("bearer tok_124");
-    let bad = format!("Basic tok_124");
+    let good = "Bearer tok_124".to_string();
+    let lower = "bearer tok_124".to_string();
+    let bad = "Basic tok_124".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_124"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_124"));
@@ -5282,9 +5282,9 @@ fn retry_policy_case_125() {
 
 #[test]
 fn bearer_parser_case_125() {
-    let good = format!("Bearer tok_125");
-    let lower = format!("bearer tok_125");
-    let bad = format!("Basic tok_125");
+    let good = "Bearer tok_125".to_string();
+    let lower = "bearer tok_125".to_string();
+    let bad = "Basic tok_125".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_125"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_125"));
@@ -5324,9 +5324,9 @@ fn retry_policy_case_126() {
 
 #[test]
 fn bearer_parser_case_126() {
-    let good = format!("Bearer tok_126");
-    let lower = format!("bearer tok_126");
-    let bad = format!("Basic tok_126");
+    let good = "Bearer tok_126".to_string();
+    let lower = "bearer tok_126".to_string();
+    let bad = "Basic tok_126".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_126"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_126"));
@@ -5366,9 +5366,9 @@ fn retry_policy_case_127() {
 
 #[test]
 fn bearer_parser_case_127() {
-    let good = format!("Bearer tok_127");
-    let lower = format!("bearer tok_127");
-    let bad = format!("Basic tok_127");
+    let good = "Bearer tok_127".to_string();
+    let lower = "bearer tok_127".to_string();
+    let bad = "Basic tok_127".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_127"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_127"));
@@ -5408,9 +5408,9 @@ fn retry_policy_case_128() {
 
 #[test]
 fn bearer_parser_case_128() {
-    let good = format!("Bearer tok_128");
-    let lower = format!("bearer tok_128");
-    let bad = format!("Basic tok_128");
+    let good = "Bearer tok_128".to_string();
+    let lower = "bearer tok_128".to_string();
+    let bad = "Basic tok_128".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_128"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_128"));
@@ -5450,9 +5450,9 @@ fn retry_policy_case_129() {
 
 #[test]
 fn bearer_parser_case_129() {
-    let good = format!("Bearer tok_129");
-    let lower = format!("bearer tok_129");
-    let bad = format!("Basic tok_129");
+    let good = "Bearer tok_129".to_string();
+    let lower = "bearer tok_129".to_string();
+    let bad = "Basic tok_129".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_129"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_129"));
@@ -5492,9 +5492,9 @@ fn retry_policy_case_130() {
 
 #[test]
 fn bearer_parser_case_130() {
-    let good = format!("Bearer tok_130");
-    let lower = format!("bearer tok_130");
-    let bad = format!("Basic tok_130");
+    let good = "Bearer tok_130".to_string();
+    let lower = "bearer tok_130".to_string();
+    let bad = "Basic tok_130".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_130"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_130"));
@@ -5534,9 +5534,9 @@ fn retry_policy_case_131() {
 
 #[test]
 fn bearer_parser_case_131() {
-    let good = format!("Bearer tok_131");
-    let lower = format!("bearer tok_131");
-    let bad = format!("Basic tok_131");
+    let good = "Bearer tok_131".to_string();
+    let lower = "bearer tok_131".to_string();
+    let bad = "Basic tok_131".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_131"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_131"));
@@ -5576,9 +5576,9 @@ fn retry_policy_case_132() {
 
 #[test]
 fn bearer_parser_case_132() {
-    let good = format!("Bearer tok_132");
-    let lower = format!("bearer tok_132");
-    let bad = format!("Basic tok_132");
+    let good = "Bearer tok_132".to_string();
+    let lower = "bearer tok_132".to_string();
+    let bad = "Basic tok_132".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_132"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_132"));
@@ -5618,9 +5618,9 @@ fn retry_policy_case_133() {
 
 #[test]
 fn bearer_parser_case_133() {
-    let good = format!("Bearer tok_133");
-    let lower = format!("bearer tok_133");
-    let bad = format!("Basic tok_133");
+    let good = "Bearer tok_133".to_string();
+    let lower = "bearer tok_133".to_string();
+    let bad = "Basic tok_133".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_133"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_133"));
@@ -5660,9 +5660,9 @@ fn retry_policy_case_134() {
 
 #[test]
 fn bearer_parser_case_134() {
-    let good = format!("Bearer tok_134");
-    let lower = format!("bearer tok_134");
-    let bad = format!("Basic tok_134");
+    let good = "Bearer tok_134".to_string();
+    let lower = "bearer tok_134".to_string();
+    let bad = "Basic tok_134".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_134"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_134"));
@@ -5702,9 +5702,9 @@ fn retry_policy_case_135() {
 
 #[test]
 fn bearer_parser_case_135() {
-    let good = format!("Bearer tok_135");
-    let lower = format!("bearer tok_135");
-    let bad = format!("Basic tok_135");
+    let good = "Bearer tok_135".to_string();
+    let lower = "bearer tok_135".to_string();
+    let bad = "Basic tok_135".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_135"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_135"));
@@ -5744,9 +5744,9 @@ fn retry_policy_case_136() {
 
 #[test]
 fn bearer_parser_case_136() {
-    let good = format!("Bearer tok_136");
-    let lower = format!("bearer tok_136");
-    let bad = format!("Basic tok_136");
+    let good = "Bearer tok_136".to_string();
+    let lower = "bearer tok_136".to_string();
+    let bad = "Basic tok_136".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_136"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_136"));
@@ -5786,9 +5786,9 @@ fn retry_policy_case_137() {
 
 #[test]
 fn bearer_parser_case_137() {
-    let good = format!("Bearer tok_137");
-    let lower = format!("bearer tok_137");
-    let bad = format!("Basic tok_137");
+    let good = "Bearer tok_137".to_string();
+    let lower = "bearer tok_137".to_string();
+    let bad = "Basic tok_137".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_137"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_137"));
@@ -5828,9 +5828,9 @@ fn retry_policy_case_138() {
 
 #[test]
 fn bearer_parser_case_138() {
-    let good = format!("Bearer tok_138");
-    let lower = format!("bearer tok_138");
-    let bad = format!("Basic tok_138");
+    let good = "Bearer tok_138".to_string();
+    let lower = "bearer tok_138".to_string();
+    let bad = "Basic tok_138".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_138"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_138"));
@@ -5870,9 +5870,9 @@ fn retry_policy_case_139() {
 
 #[test]
 fn bearer_parser_case_139() {
-    let good = format!("Bearer tok_139");
-    let lower = format!("bearer tok_139");
-    let bad = format!("Basic tok_139");
+    let good = "Bearer tok_139".to_string();
+    let lower = "bearer tok_139".to_string();
+    let bad = "Basic tok_139".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_139"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_139"));
@@ -5912,9 +5912,9 @@ fn retry_policy_case_140() {
 
 #[test]
 fn bearer_parser_case_140() {
-    let good = format!("Bearer tok_140");
-    let lower = format!("bearer tok_140");
-    let bad = format!("Basic tok_140");
+    let good = "Bearer tok_140".to_string();
+    let lower = "bearer tok_140".to_string();
+    let bad = "Basic tok_140".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_140"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_140"));
@@ -5954,9 +5954,9 @@ fn retry_policy_case_141() {
 
 #[test]
 fn bearer_parser_case_141() {
-    let good = format!("Bearer tok_141");
-    let lower = format!("bearer tok_141");
-    let bad = format!("Basic tok_141");
+    let good = "Bearer tok_141".to_string();
+    let lower = "bearer tok_141".to_string();
+    let bad = "Basic tok_141".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_141"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_141"));
@@ -5996,9 +5996,9 @@ fn retry_policy_case_142() {
 
 #[test]
 fn bearer_parser_case_142() {
-    let good = format!("Bearer tok_142");
-    let lower = format!("bearer tok_142");
-    let bad = format!("Basic tok_142");
+    let good = "Bearer tok_142".to_string();
+    let lower = "bearer tok_142".to_string();
+    let bad = "Basic tok_142".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_142"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_142"));
@@ -6038,9 +6038,9 @@ fn retry_policy_case_143() {
 
 #[test]
 fn bearer_parser_case_143() {
-    let good = format!("Bearer tok_143");
-    let lower = format!("bearer tok_143");
-    let bad = format!("Basic tok_143");
+    let good = "Bearer tok_143".to_string();
+    let lower = "bearer tok_143".to_string();
+    let bad = "Basic tok_143".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_143"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_143"));
@@ -6080,9 +6080,9 @@ fn retry_policy_case_144() {
 
 #[test]
 fn bearer_parser_case_144() {
-    let good = format!("Bearer tok_144");
-    let lower = format!("bearer tok_144");
-    let bad = format!("Basic tok_144");
+    let good = "Bearer tok_144".to_string();
+    let lower = "bearer tok_144".to_string();
+    let bad = "Basic tok_144".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_144"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_144"));
@@ -6122,9 +6122,9 @@ fn retry_policy_case_145() {
 
 #[test]
 fn bearer_parser_case_145() {
-    let good = format!("Bearer tok_145");
-    let lower = format!("bearer tok_145");
-    let bad = format!("Basic tok_145");
+    let good = "Bearer tok_145".to_string();
+    let lower = "bearer tok_145".to_string();
+    let bad = "Basic tok_145".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_145"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_145"));
@@ -6164,9 +6164,9 @@ fn retry_policy_case_146() {
 
 #[test]
 fn bearer_parser_case_146() {
-    let good = format!("Bearer tok_146");
-    let lower = format!("bearer tok_146");
-    let bad = format!("Basic tok_146");
+    let good = "Bearer tok_146".to_string();
+    let lower = "bearer tok_146".to_string();
+    let bad = "Basic tok_146".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_146"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_146"));
@@ -6206,9 +6206,9 @@ fn retry_policy_case_147() {
 
 #[test]
 fn bearer_parser_case_147() {
-    let good = format!("Bearer tok_147");
-    let lower = format!("bearer tok_147");
-    let bad = format!("Basic tok_147");
+    let good = "Bearer tok_147".to_string();
+    let lower = "bearer tok_147".to_string();
+    let bad = "Basic tok_147".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_147"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_147"));
@@ -6248,9 +6248,9 @@ fn retry_policy_case_148() {
 
 #[test]
 fn bearer_parser_case_148() {
-    let good = format!("Bearer tok_148");
-    let lower = format!("bearer tok_148");
-    let bad = format!("Basic tok_148");
+    let good = "Bearer tok_148".to_string();
+    let lower = "bearer tok_148".to_string();
+    let bad = "Basic tok_148".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_148"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_148"));
@@ -6290,9 +6290,9 @@ fn retry_policy_case_149() {
 
 #[test]
 fn bearer_parser_case_149() {
-    let good = format!("Bearer tok_149");
-    let lower = format!("bearer tok_149");
-    let bad = format!("Basic tok_149");
+    let good = "Bearer tok_149".to_string();
+    let lower = "bearer tok_149".to_string();
+    let bad = "Basic tok_149".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_149"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_149"));
@@ -6332,9 +6332,9 @@ fn retry_policy_case_150() {
 
 #[test]
 fn bearer_parser_case_150() {
-    let good = format!("Bearer tok_150");
-    let lower = format!("bearer tok_150");
-    let bad = format!("Basic tok_150");
+    let good = "Bearer tok_150".to_string();
+    let lower = "bearer tok_150".to_string();
+    let bad = "Basic tok_150".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_150"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_150"));
@@ -6374,9 +6374,9 @@ fn retry_policy_case_151() {
 
 #[test]
 fn bearer_parser_case_151() {
-    let good = format!("Bearer tok_151");
-    let lower = format!("bearer tok_151");
-    let bad = format!("Basic tok_151");
+    let good = "Bearer tok_151".to_string();
+    let lower = "bearer tok_151".to_string();
+    let bad = "Basic tok_151".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_151"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_151"));
@@ -6416,9 +6416,9 @@ fn retry_policy_case_152() {
 
 #[test]
 fn bearer_parser_case_152() {
-    let good = format!("Bearer tok_152");
-    let lower = format!("bearer tok_152");
-    let bad = format!("Basic tok_152");
+    let good = "Bearer tok_152".to_string();
+    let lower = "bearer tok_152".to_string();
+    let bad = "Basic tok_152".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_152"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_152"));
@@ -6458,9 +6458,9 @@ fn retry_policy_case_153() {
 
 #[test]
 fn bearer_parser_case_153() {
-    let good = format!("Bearer tok_153");
-    let lower = format!("bearer tok_153");
-    let bad = format!("Basic tok_153");
+    let good = "Bearer tok_153".to_string();
+    let lower = "bearer tok_153".to_string();
+    let bad = "Basic tok_153".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_153"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_153"));
@@ -6500,9 +6500,9 @@ fn retry_policy_case_154() {
 
 #[test]
 fn bearer_parser_case_154() {
-    let good = format!("Bearer tok_154");
-    let lower = format!("bearer tok_154");
-    let bad = format!("Basic tok_154");
+    let good = "Bearer tok_154".to_string();
+    let lower = "bearer tok_154".to_string();
+    let bad = "Basic tok_154".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_154"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_154"));
@@ -6542,9 +6542,9 @@ fn retry_policy_case_155() {
 
 #[test]
 fn bearer_parser_case_155() {
-    let good = format!("Bearer tok_155");
-    let lower = format!("bearer tok_155");
-    let bad = format!("Basic tok_155");
+    let good = "Bearer tok_155".to_string();
+    let lower = "bearer tok_155".to_string();
+    let bad = "Basic tok_155".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_155"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_155"));
@@ -6584,9 +6584,9 @@ fn retry_policy_case_156() {
 
 #[test]
 fn bearer_parser_case_156() {
-    let good = format!("Bearer tok_156");
-    let lower = format!("bearer tok_156");
-    let bad = format!("Basic tok_156");
+    let good = "Bearer tok_156".to_string();
+    let lower = "bearer tok_156".to_string();
+    let bad = "Basic tok_156".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_156"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_156"));
@@ -6626,9 +6626,9 @@ fn retry_policy_case_157() {
 
 #[test]
 fn bearer_parser_case_157() {
-    let good = format!("Bearer tok_157");
-    let lower = format!("bearer tok_157");
-    let bad = format!("Basic tok_157");
+    let good = "Bearer tok_157".to_string();
+    let lower = "bearer tok_157".to_string();
+    let bad = "Basic tok_157".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_157"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_157"));
@@ -6668,9 +6668,9 @@ fn retry_policy_case_158() {
 
 #[test]
 fn bearer_parser_case_158() {
-    let good = format!("Bearer tok_158");
-    let lower = format!("bearer tok_158");
-    let bad = format!("Basic tok_158");
+    let good = "Bearer tok_158".to_string();
+    let lower = "bearer tok_158".to_string();
+    let bad = "Basic tok_158".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_158"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_158"));
@@ -6710,9 +6710,9 @@ fn retry_policy_case_159() {
 
 #[test]
 fn bearer_parser_case_159() {
-    let good = format!("Bearer tok_159");
-    let lower = format!("bearer tok_159");
-    let bad = format!("Basic tok_159");
+    let good = "Bearer tok_159".to_string();
+    let lower = "bearer tok_159".to_string();
+    let bad = "Basic tok_159".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_159"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_159"));
@@ -6752,9 +6752,9 @@ fn retry_policy_case_160() {
 
 #[test]
 fn bearer_parser_case_160() {
-    let good = format!("Bearer tok_160");
-    let lower = format!("bearer tok_160");
-    let bad = format!("Basic tok_160");
+    let good = "Bearer tok_160".to_string();
+    let lower = "bearer tok_160".to_string();
+    let bad = "Basic tok_160".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_160"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_160"));
@@ -6794,9 +6794,9 @@ fn retry_policy_case_161() {
 
 #[test]
 fn bearer_parser_case_161() {
-    let good = format!("Bearer tok_161");
-    let lower = format!("bearer tok_161");
-    let bad = format!("Basic tok_161");
+    let good = "Bearer tok_161".to_string();
+    let lower = "bearer tok_161".to_string();
+    let bad = "Basic tok_161".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_161"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_161"));
@@ -6836,9 +6836,9 @@ fn retry_policy_case_162() {
 
 #[test]
 fn bearer_parser_case_162() {
-    let good = format!("Bearer tok_162");
-    let lower = format!("bearer tok_162");
-    let bad = format!("Basic tok_162");
+    let good = "Bearer tok_162".to_string();
+    let lower = "bearer tok_162".to_string();
+    let bad = "Basic tok_162".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_162"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_162"));
@@ -6878,9 +6878,9 @@ fn retry_policy_case_163() {
 
 #[test]
 fn bearer_parser_case_163() {
-    let good = format!("Bearer tok_163");
-    let lower = format!("bearer tok_163");
-    let bad = format!("Basic tok_163");
+    let good = "Bearer tok_163".to_string();
+    let lower = "bearer tok_163".to_string();
+    let bad = "Basic tok_163".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_163"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_163"));
@@ -6920,9 +6920,9 @@ fn retry_policy_case_164() {
 
 #[test]
 fn bearer_parser_case_164() {
-    let good = format!("Bearer tok_164");
-    let lower = format!("bearer tok_164");
-    let bad = format!("Basic tok_164");
+    let good = "Bearer tok_164".to_string();
+    let lower = "bearer tok_164".to_string();
+    let bad = "Basic tok_164".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_164"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_164"));
@@ -6962,9 +6962,9 @@ fn retry_policy_case_165() {
 
 #[test]
 fn bearer_parser_case_165() {
-    let good = format!("Bearer tok_165");
-    let lower = format!("bearer tok_165");
-    let bad = format!("Basic tok_165");
+    let good = "Bearer tok_165".to_string();
+    let lower = "bearer tok_165".to_string();
+    let bad = "Basic tok_165".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_165"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_165"));
@@ -7004,9 +7004,9 @@ fn retry_policy_case_166() {
 
 #[test]
 fn bearer_parser_case_166() {
-    let good = format!("Bearer tok_166");
-    let lower = format!("bearer tok_166");
-    let bad = format!("Basic tok_166");
+    let good = "Bearer tok_166".to_string();
+    let lower = "bearer tok_166".to_string();
+    let bad = "Basic tok_166".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_166"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_166"));
@@ -7046,9 +7046,9 @@ fn retry_policy_case_167() {
 
 #[test]
 fn bearer_parser_case_167() {
-    let good = format!("Bearer tok_167");
-    let lower = format!("bearer tok_167");
-    let bad = format!("Basic tok_167");
+    let good = "Bearer tok_167".to_string();
+    let lower = "bearer tok_167".to_string();
+    let bad = "Basic tok_167".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_167"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_167"));
@@ -7088,9 +7088,9 @@ fn retry_policy_case_168() {
 
 #[test]
 fn bearer_parser_case_168() {
-    let good = format!("Bearer tok_168");
-    let lower = format!("bearer tok_168");
-    let bad = format!("Basic tok_168");
+    let good = "Bearer tok_168".to_string();
+    let lower = "bearer tok_168".to_string();
+    let bad = "Basic tok_168".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_168"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_168"));
@@ -7130,9 +7130,9 @@ fn retry_policy_case_169() {
 
 #[test]
 fn bearer_parser_case_169() {
-    let good = format!("Bearer tok_169");
-    let lower = format!("bearer tok_169");
-    let bad = format!("Basic tok_169");
+    let good = "Bearer tok_169".to_string();
+    let lower = "bearer tok_169".to_string();
+    let bad = "Basic tok_169".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_169"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_169"));
@@ -7172,9 +7172,9 @@ fn retry_policy_case_170() {
 
 #[test]
 fn bearer_parser_case_170() {
-    let good = format!("Bearer tok_170");
-    let lower = format!("bearer tok_170");
-    let bad = format!("Basic tok_170");
+    let good = "Bearer tok_170".to_string();
+    let lower = "bearer tok_170".to_string();
+    let bad = "Basic tok_170".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_170"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_170"));
@@ -7214,9 +7214,9 @@ fn retry_policy_case_171() {
 
 #[test]
 fn bearer_parser_case_171() {
-    let good = format!("Bearer tok_171");
-    let lower = format!("bearer tok_171");
-    let bad = format!("Basic tok_171");
+    let good = "Bearer tok_171".to_string();
+    let lower = "bearer tok_171".to_string();
+    let bad = "Basic tok_171".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_171"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_171"));
@@ -7256,9 +7256,9 @@ fn retry_policy_case_172() {
 
 #[test]
 fn bearer_parser_case_172() {
-    let good = format!("Bearer tok_172");
-    let lower = format!("bearer tok_172");
-    let bad = format!("Basic tok_172");
+    let good = "Bearer tok_172".to_string();
+    let lower = "bearer tok_172".to_string();
+    let bad = "Basic tok_172".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_172"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_172"));
@@ -7298,9 +7298,9 @@ fn retry_policy_case_173() {
 
 #[test]
 fn bearer_parser_case_173() {
-    let good = format!("Bearer tok_173");
-    let lower = format!("bearer tok_173");
-    let bad = format!("Basic tok_173");
+    let good = "Bearer tok_173".to_string();
+    let lower = "bearer tok_173".to_string();
+    let bad = "Basic tok_173".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_173"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_173"));
@@ -7340,9 +7340,9 @@ fn retry_policy_case_174() {
 
 #[test]
 fn bearer_parser_case_174() {
-    let good = format!("Bearer tok_174");
-    let lower = format!("bearer tok_174");
-    let bad = format!("Basic tok_174");
+    let good = "Bearer tok_174".to_string();
+    let lower = "bearer tok_174".to_string();
+    let bad = "Basic tok_174".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_174"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_174"));
@@ -7382,9 +7382,9 @@ fn retry_policy_case_175() {
 
 #[test]
 fn bearer_parser_case_175() {
-    let good = format!("Bearer tok_175");
-    let lower = format!("bearer tok_175");
-    let bad = format!("Basic tok_175");
+    let good = "Bearer tok_175".to_string();
+    let lower = "bearer tok_175".to_string();
+    let bad = "Basic tok_175".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_175"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_175"));
@@ -7424,9 +7424,9 @@ fn retry_policy_case_176() {
 
 #[test]
 fn bearer_parser_case_176() {
-    let good = format!("Bearer tok_176");
-    let lower = format!("bearer tok_176");
-    let bad = format!("Basic tok_176");
+    let good = "Bearer tok_176".to_string();
+    let lower = "bearer tok_176".to_string();
+    let bad = "Basic tok_176".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_176"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_176"));
@@ -7466,9 +7466,9 @@ fn retry_policy_case_177() {
 
 #[test]
 fn bearer_parser_case_177() {
-    let good = format!("Bearer tok_177");
-    let lower = format!("bearer tok_177");
-    let bad = format!("Basic tok_177");
+    let good = "Bearer tok_177".to_string();
+    let lower = "bearer tok_177".to_string();
+    let bad = "Basic tok_177".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_177"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_177"));
@@ -7508,9 +7508,9 @@ fn retry_policy_case_178() {
 
 #[test]
 fn bearer_parser_case_178() {
-    let good = format!("Bearer tok_178");
-    let lower = format!("bearer tok_178");
-    let bad = format!("Basic tok_178");
+    let good = "Bearer tok_178".to_string();
+    let lower = "bearer tok_178".to_string();
+    let bad = "Basic tok_178".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_178"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_178"));
@@ -7550,9 +7550,9 @@ fn retry_policy_case_179() {
 
 #[test]
 fn bearer_parser_case_179() {
-    let good = format!("Bearer tok_179");
-    let lower = format!("bearer tok_179");
-    let bad = format!("Basic tok_179");
+    let good = "Bearer tok_179".to_string();
+    let lower = "bearer tok_179".to_string();
+    let bad = "Basic tok_179".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_179"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_179"));
@@ -7592,9 +7592,9 @@ fn retry_policy_case_180() {
 
 #[test]
 fn bearer_parser_case_180() {
-    let good = format!("Bearer tok_180");
-    let lower = format!("bearer tok_180");
-    let bad = format!("Basic tok_180");
+    let good = "Bearer tok_180".to_string();
+    let lower = "bearer tok_180".to_string();
+    let bad = "Basic tok_180".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_180"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_180"));
@@ -7634,9 +7634,9 @@ fn retry_policy_case_181() {
 
 #[test]
 fn bearer_parser_case_181() {
-    let good = format!("Bearer tok_181");
-    let lower = format!("bearer tok_181");
-    let bad = format!("Basic tok_181");
+    let good = "Bearer tok_181".to_string();
+    let lower = "bearer tok_181".to_string();
+    let bad = "Basic tok_181".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_181"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_181"));
@@ -7676,9 +7676,9 @@ fn retry_policy_case_182() {
 
 #[test]
 fn bearer_parser_case_182() {
-    let good = format!("Bearer tok_182");
-    let lower = format!("bearer tok_182");
-    let bad = format!("Basic tok_182");
+    let good = "Bearer tok_182".to_string();
+    let lower = "bearer tok_182".to_string();
+    let bad = "Basic tok_182".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_182"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_182"));
@@ -7718,9 +7718,9 @@ fn retry_policy_case_183() {
 
 #[test]
 fn bearer_parser_case_183() {
-    let good = format!("Bearer tok_183");
-    let lower = format!("bearer tok_183");
-    let bad = format!("Basic tok_183");
+    let good = "Bearer tok_183".to_string();
+    let lower = "bearer tok_183".to_string();
+    let bad = "Basic tok_183".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_183"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_183"));
@@ -7760,9 +7760,9 @@ fn retry_policy_case_184() {
 
 #[test]
 fn bearer_parser_case_184() {
-    let good = format!("Bearer tok_184");
-    let lower = format!("bearer tok_184");
-    let bad = format!("Basic tok_184");
+    let good = "Bearer tok_184".to_string();
+    let lower = "bearer tok_184".to_string();
+    let bad = "Basic tok_184".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_184"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_184"));
@@ -7802,9 +7802,9 @@ fn retry_policy_case_185() {
 
 #[test]
 fn bearer_parser_case_185() {
-    let good = format!("Bearer tok_185");
-    let lower = format!("bearer tok_185");
-    let bad = format!("Basic tok_185");
+    let good = "Bearer tok_185".to_string();
+    let lower = "bearer tok_185".to_string();
+    let bad = "Basic tok_185".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_185"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_185"));
@@ -7844,9 +7844,9 @@ fn retry_policy_case_186() {
 
 #[test]
 fn bearer_parser_case_186() {
-    let good = format!("Bearer tok_186");
-    let lower = format!("bearer tok_186");
-    let bad = format!("Basic tok_186");
+    let good = "Bearer tok_186".to_string();
+    let lower = "bearer tok_186".to_string();
+    let bad = "Basic tok_186".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_186"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_186"));
@@ -7886,9 +7886,9 @@ fn retry_policy_case_187() {
 
 #[test]
 fn bearer_parser_case_187() {
-    let good = format!("Bearer tok_187");
-    let lower = format!("bearer tok_187");
-    let bad = format!("Basic tok_187");
+    let good = "Bearer tok_187".to_string();
+    let lower = "bearer tok_187".to_string();
+    let bad = "Basic tok_187".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_187"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_187"));
@@ -7928,9 +7928,9 @@ fn retry_policy_case_188() {
 
 #[test]
 fn bearer_parser_case_188() {
-    let good = format!("Bearer tok_188");
-    let lower = format!("bearer tok_188");
-    let bad = format!("Basic tok_188");
+    let good = "Bearer tok_188".to_string();
+    let lower = "bearer tok_188".to_string();
+    let bad = "Basic tok_188".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_188"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_188"));
@@ -7970,9 +7970,9 @@ fn retry_policy_case_189() {
 
 #[test]
 fn bearer_parser_case_189() {
-    let good = format!("Bearer tok_189");
-    let lower = format!("bearer tok_189");
-    let bad = format!("Basic tok_189");
+    let good = "Bearer tok_189".to_string();
+    let lower = "bearer tok_189".to_string();
+    let bad = "Basic tok_189".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_189"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_189"));
@@ -8012,9 +8012,9 @@ fn retry_policy_case_190() {
 
 #[test]
 fn bearer_parser_case_190() {
-    let good = format!("Bearer tok_190");
-    let lower = format!("bearer tok_190");
-    let bad = format!("Basic tok_190");
+    let good = "Bearer tok_190".to_string();
+    let lower = "bearer tok_190".to_string();
+    let bad = "Basic tok_190".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_190"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_190"));
@@ -8054,9 +8054,9 @@ fn retry_policy_case_191() {
 
 #[test]
 fn bearer_parser_case_191() {
-    let good = format!("Bearer tok_191");
-    let lower = format!("bearer tok_191");
-    let bad = format!("Basic tok_191");
+    let good = "Bearer tok_191".to_string();
+    let lower = "bearer tok_191".to_string();
+    let bad = "Basic tok_191".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_191"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_191"));
@@ -8096,9 +8096,9 @@ fn retry_policy_case_192() {
 
 #[test]
 fn bearer_parser_case_192() {
-    let good = format!("Bearer tok_192");
-    let lower = format!("bearer tok_192");
-    let bad = format!("Basic tok_192");
+    let good = "Bearer tok_192".to_string();
+    let lower = "bearer tok_192".to_string();
+    let bad = "Basic tok_192".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_192"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_192"));
@@ -8138,9 +8138,9 @@ fn retry_policy_case_193() {
 
 #[test]
 fn bearer_parser_case_193() {
-    let good = format!("Bearer tok_193");
-    let lower = format!("bearer tok_193");
-    let bad = format!("Basic tok_193");
+    let good = "Bearer tok_193".to_string();
+    let lower = "bearer tok_193".to_string();
+    let bad = "Basic tok_193".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_193"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_193"));
@@ -8180,9 +8180,9 @@ fn retry_policy_case_194() {
 
 #[test]
 fn bearer_parser_case_194() {
-    let good = format!("Bearer tok_194");
-    let lower = format!("bearer tok_194");
-    let bad = format!("Basic tok_194");
+    let good = "Bearer tok_194".to_string();
+    let lower = "bearer tok_194".to_string();
+    let bad = "Basic tok_194".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_194"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_194"));
@@ -8222,9 +8222,9 @@ fn retry_policy_case_195() {
 
 #[test]
 fn bearer_parser_case_195() {
-    let good = format!("Bearer tok_195");
-    let lower = format!("bearer tok_195");
-    let bad = format!("Basic tok_195");
+    let good = "Bearer tok_195".to_string();
+    let lower = "bearer tok_195".to_string();
+    let bad = "Basic tok_195".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_195"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_195"));
@@ -8264,9 +8264,9 @@ fn retry_policy_case_196() {
 
 #[test]
 fn bearer_parser_case_196() {
-    let good = format!("Bearer tok_196");
-    let lower = format!("bearer tok_196");
-    let bad = format!("Basic tok_196");
+    let good = "Bearer tok_196".to_string();
+    let lower = "bearer tok_196".to_string();
+    let bad = "Basic tok_196".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_196"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_196"));
@@ -8306,9 +8306,9 @@ fn retry_policy_case_197() {
 
 #[test]
 fn bearer_parser_case_197() {
-    let good = format!("Bearer tok_197");
-    let lower = format!("bearer tok_197");
-    let bad = format!("Basic tok_197");
+    let good = "Bearer tok_197".to_string();
+    let lower = "bearer tok_197".to_string();
+    let bad = "Basic tok_197".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_197"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_197"));
@@ -8348,9 +8348,9 @@ fn retry_policy_case_198() {
 
 #[test]
 fn bearer_parser_case_198() {
-    let good = format!("Bearer tok_198");
-    let lower = format!("bearer tok_198");
-    let bad = format!("Basic tok_198");
+    let good = "Bearer tok_198".to_string();
+    let lower = "bearer tok_198".to_string();
+    let bad = "Basic tok_198".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_198"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_198"));
@@ -8390,9 +8390,9 @@ fn retry_policy_case_199() {
 
 #[test]
 fn bearer_parser_case_199() {
-    let good = format!("Bearer tok_199");
-    let lower = format!("bearer tok_199");
-    let bad = format!("Basic tok_199");
+    let good = "Bearer tok_199".to_string();
+    let lower = "bearer tok_199".to_string();
+    let bad = "Basic tok_199".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_199"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_199"));
@@ -8432,9 +8432,9 @@ fn retry_policy_case_200() {
 
 #[test]
 fn bearer_parser_case_200() {
-    let good = format!("Bearer tok_200");
-    let lower = format!("bearer tok_200");
-    let bad = format!("Basic tok_200");
+    let good = "Bearer tok_200".to_string();
+    let lower = "bearer tok_200".to_string();
+    let bad = "Basic tok_200".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_200"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_200"));
@@ -8474,9 +8474,9 @@ fn retry_policy_case_201() {
 
 #[test]
 fn bearer_parser_case_201() {
-    let good = format!("Bearer tok_201");
-    let lower = format!("bearer tok_201");
-    let bad = format!("Basic tok_201");
+    let good = "Bearer tok_201".to_string();
+    let lower = "bearer tok_201".to_string();
+    let bad = "Basic tok_201".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_201"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_201"));
@@ -8516,9 +8516,9 @@ fn retry_policy_case_202() {
 
 #[test]
 fn bearer_parser_case_202() {
-    let good = format!("Bearer tok_202");
-    let lower = format!("bearer tok_202");
-    let bad = format!("Basic tok_202");
+    let good = "Bearer tok_202".to_string();
+    let lower = "bearer tok_202".to_string();
+    let bad = "Basic tok_202".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_202"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_202"));
@@ -8558,9 +8558,9 @@ fn retry_policy_case_203() {
 
 #[test]
 fn bearer_parser_case_203() {
-    let good = format!("Bearer tok_203");
-    let lower = format!("bearer tok_203");
-    let bad = format!("Basic tok_203");
+    let good = "Bearer tok_203".to_string();
+    let lower = "bearer tok_203".to_string();
+    let bad = "Basic tok_203".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_203"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_203"));
@@ -8600,9 +8600,9 @@ fn retry_policy_case_204() {
 
 #[test]
 fn bearer_parser_case_204() {
-    let good = format!("Bearer tok_204");
-    let lower = format!("bearer tok_204");
-    let bad = format!("Basic tok_204");
+    let good = "Bearer tok_204".to_string();
+    let lower = "bearer tok_204".to_string();
+    let bad = "Basic tok_204".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_204"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_204"));
@@ -8642,9 +8642,9 @@ fn retry_policy_case_205() {
 
 #[test]
 fn bearer_parser_case_205() {
-    let good = format!("Bearer tok_205");
-    let lower = format!("bearer tok_205");
-    let bad = format!("Basic tok_205");
+    let good = "Bearer tok_205".to_string();
+    let lower = "bearer tok_205".to_string();
+    let bad = "Basic tok_205".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_205"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_205"));
@@ -8684,9 +8684,9 @@ fn retry_policy_case_206() {
 
 #[test]
 fn bearer_parser_case_206() {
-    let good = format!("Bearer tok_206");
-    let lower = format!("bearer tok_206");
-    let bad = format!("Basic tok_206");
+    let good = "Bearer tok_206".to_string();
+    let lower = "bearer tok_206".to_string();
+    let bad = "Basic tok_206".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_206"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_206"));
@@ -8726,9 +8726,9 @@ fn retry_policy_case_207() {
 
 #[test]
 fn bearer_parser_case_207() {
-    let good = format!("Bearer tok_207");
-    let lower = format!("bearer tok_207");
-    let bad = format!("Basic tok_207");
+    let good = "Bearer tok_207".to_string();
+    let lower = "bearer tok_207".to_string();
+    let bad = "Basic tok_207".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_207"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_207"));
@@ -8768,9 +8768,9 @@ fn retry_policy_case_208() {
 
 #[test]
 fn bearer_parser_case_208() {
-    let good = format!("Bearer tok_208");
-    let lower = format!("bearer tok_208");
-    let bad = format!("Basic tok_208");
+    let good = "Bearer tok_208".to_string();
+    let lower = "bearer tok_208".to_string();
+    let bad = "Basic tok_208".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_208"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_208"));
@@ -8810,9 +8810,9 @@ fn retry_policy_case_209() {
 
 #[test]
 fn bearer_parser_case_209() {
-    let good = format!("Bearer tok_209");
-    let lower = format!("bearer tok_209");
-    let bad = format!("Basic tok_209");
+    let good = "Bearer tok_209".to_string();
+    let lower = "bearer tok_209".to_string();
+    let bad = "Basic tok_209".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_209"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_209"));
@@ -8852,9 +8852,9 @@ fn retry_policy_case_210() {
 
 #[test]
 fn bearer_parser_case_210() {
-    let good = format!("Bearer tok_210");
-    let lower = format!("bearer tok_210");
-    let bad = format!("Basic tok_210");
+    let good = "Bearer tok_210".to_string();
+    let lower = "bearer tok_210".to_string();
+    let bad = "Basic tok_210".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_210"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_210"));
@@ -8894,9 +8894,9 @@ fn retry_policy_case_211() {
 
 #[test]
 fn bearer_parser_case_211() {
-    let good = format!("Bearer tok_211");
-    let lower = format!("bearer tok_211");
-    let bad = format!("Basic tok_211");
+    let good = "Bearer tok_211".to_string();
+    let lower = "bearer tok_211".to_string();
+    let bad = "Basic tok_211".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_211"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_211"));
@@ -8936,9 +8936,9 @@ fn retry_policy_case_212() {
 
 #[test]
 fn bearer_parser_case_212() {
-    let good = format!("Bearer tok_212");
-    let lower = format!("bearer tok_212");
-    let bad = format!("Basic tok_212");
+    let good = "Bearer tok_212".to_string();
+    let lower = "bearer tok_212".to_string();
+    let bad = "Basic tok_212".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_212"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_212"));
@@ -8978,9 +8978,9 @@ fn retry_policy_case_213() {
 
 #[test]
 fn bearer_parser_case_213() {
-    let good = format!("Bearer tok_213");
-    let lower = format!("bearer tok_213");
-    let bad = format!("Basic tok_213");
+    let good = "Bearer tok_213".to_string();
+    let lower = "bearer tok_213".to_string();
+    let bad = "Basic tok_213".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_213"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_213"));
@@ -9020,9 +9020,9 @@ fn retry_policy_case_214() {
 
 #[test]
 fn bearer_parser_case_214() {
-    let good = format!("Bearer tok_214");
-    let lower = format!("bearer tok_214");
-    let bad = format!("Basic tok_214");
+    let good = "Bearer tok_214".to_string();
+    let lower = "bearer tok_214".to_string();
+    let bad = "Basic tok_214".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_214"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_214"));
@@ -9062,9 +9062,9 @@ fn retry_policy_case_215() {
 
 #[test]
 fn bearer_parser_case_215() {
-    let good = format!("Bearer tok_215");
-    let lower = format!("bearer tok_215");
-    let bad = format!("Basic tok_215");
+    let good = "Bearer tok_215".to_string();
+    let lower = "bearer tok_215".to_string();
+    let bad = "Basic tok_215".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_215"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_215"));
@@ -9104,9 +9104,9 @@ fn retry_policy_case_216() {
 
 #[test]
 fn bearer_parser_case_216() {
-    let good = format!("Bearer tok_216");
-    let lower = format!("bearer tok_216");
-    let bad = format!("Basic tok_216");
+    let good = "Bearer tok_216".to_string();
+    let lower = "bearer tok_216".to_string();
+    let bad = "Basic tok_216".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_216"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_216"));
@@ -9146,9 +9146,9 @@ fn retry_policy_case_217() {
 
 #[test]
 fn bearer_parser_case_217() {
-    let good = format!("Bearer tok_217");
-    let lower = format!("bearer tok_217");
-    let bad = format!("Basic tok_217");
+    let good = "Bearer tok_217".to_string();
+    let lower = "bearer tok_217".to_string();
+    let bad = "Basic tok_217".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_217"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_217"));
@@ -9188,9 +9188,9 @@ fn retry_policy_case_218() {
 
 #[test]
 fn bearer_parser_case_218() {
-    let good = format!("Bearer tok_218");
-    let lower = format!("bearer tok_218");
-    let bad = format!("Basic tok_218");
+    let good = "Bearer tok_218".to_string();
+    let lower = "bearer tok_218".to_string();
+    let bad = "Basic tok_218".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_218"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_218"));
@@ -9230,9 +9230,9 @@ fn retry_policy_case_219() {
 
 #[test]
 fn bearer_parser_case_219() {
-    let good = format!("Bearer tok_219");
-    let lower = format!("bearer tok_219");
-    let bad = format!("Basic tok_219");
+    let good = "Bearer tok_219".to_string();
+    let lower = "bearer tok_219".to_string();
+    let bad = "Basic tok_219".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_219"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_219"));
@@ -9272,9 +9272,9 @@ fn retry_policy_case_220() {
 
 #[test]
 fn bearer_parser_case_220() {
-    let good = format!("Bearer tok_220");
-    let lower = format!("bearer tok_220");
-    let bad = format!("Basic tok_220");
+    let good = "Bearer tok_220".to_string();
+    let lower = "bearer tok_220".to_string();
+    let bad = "Basic tok_220".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_220"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_220"));
@@ -9314,9 +9314,9 @@ fn retry_policy_case_221() {
 
 #[test]
 fn bearer_parser_case_221() {
-    let good = format!("Bearer tok_221");
-    let lower = format!("bearer tok_221");
-    let bad = format!("Basic tok_221");
+    let good = "Bearer tok_221".to_string();
+    let lower = "bearer tok_221".to_string();
+    let bad = "Basic tok_221".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_221"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_221"));
@@ -9356,9 +9356,9 @@ fn retry_policy_case_222() {
 
 #[test]
 fn bearer_parser_case_222() {
-    let good = format!("Bearer tok_222");
-    let lower = format!("bearer tok_222");
-    let bad = format!("Basic tok_222");
+    let good = "Bearer tok_222".to_string();
+    let lower = "bearer tok_222".to_string();
+    let bad = "Basic tok_222".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_222"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_222"));
@@ -9398,9 +9398,9 @@ fn retry_policy_case_223() {
 
 #[test]
 fn bearer_parser_case_223() {
-    let good = format!("Bearer tok_223");
-    let lower = format!("bearer tok_223");
-    let bad = format!("Basic tok_223");
+    let good = "Bearer tok_223".to_string();
+    let lower = "bearer tok_223".to_string();
+    let bad = "Basic tok_223".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_223"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_223"));
@@ -9440,9 +9440,9 @@ fn retry_policy_case_224() {
 
 #[test]
 fn bearer_parser_case_224() {
-    let good = format!("Bearer tok_224");
-    let lower = format!("bearer tok_224");
-    let bad = format!("Basic tok_224");
+    let good = "Bearer tok_224".to_string();
+    let lower = "bearer tok_224".to_string();
+    let bad = "Basic tok_224".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_224"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_224"));
@@ -9482,9 +9482,9 @@ fn retry_policy_case_225() {
 
 #[test]
 fn bearer_parser_case_225() {
-    let good = format!("Bearer tok_225");
-    let lower = format!("bearer tok_225");
-    let bad = format!("Basic tok_225");
+    let good = "Bearer tok_225".to_string();
+    let lower = "bearer tok_225".to_string();
+    let bad = "Basic tok_225".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_225"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_225"));
@@ -9524,9 +9524,9 @@ fn retry_policy_case_226() {
 
 #[test]
 fn bearer_parser_case_226() {
-    let good = format!("Bearer tok_226");
-    let lower = format!("bearer tok_226");
-    let bad = format!("Basic tok_226");
+    let good = "Bearer tok_226".to_string();
+    let lower = "bearer tok_226".to_string();
+    let bad = "Basic tok_226".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_226"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_226"));
@@ -9566,9 +9566,9 @@ fn retry_policy_case_227() {
 
 #[test]
 fn bearer_parser_case_227() {
-    let good = format!("Bearer tok_227");
-    let lower = format!("bearer tok_227");
-    let bad = format!("Basic tok_227");
+    let good = "Bearer tok_227".to_string();
+    let lower = "bearer tok_227".to_string();
+    let bad = "Basic tok_227".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_227"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_227"));
@@ -9608,9 +9608,9 @@ fn retry_policy_case_228() {
 
 #[test]
 fn bearer_parser_case_228() {
-    let good = format!("Bearer tok_228");
-    let lower = format!("bearer tok_228");
-    let bad = format!("Basic tok_228");
+    let good = "Bearer tok_228".to_string();
+    let lower = "bearer tok_228".to_string();
+    let bad = "Basic tok_228".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_228"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_228"));
@@ -9650,9 +9650,9 @@ fn retry_policy_case_229() {
 
 #[test]
 fn bearer_parser_case_229() {
-    let good = format!("Bearer tok_229");
-    let lower = format!("bearer tok_229");
-    let bad = format!("Basic tok_229");
+    let good = "Bearer tok_229".to_string();
+    let lower = "bearer tok_229".to_string();
+    let bad = "Basic tok_229".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_229"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_229"));
@@ -9692,9 +9692,9 @@ fn retry_policy_case_230() {
 
 #[test]
 fn bearer_parser_case_230() {
-    let good = format!("Bearer tok_230");
-    let lower = format!("bearer tok_230");
-    let bad = format!("Basic tok_230");
+    let good = "Bearer tok_230".to_string();
+    let lower = "bearer tok_230".to_string();
+    let bad = "Basic tok_230".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_230"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_230"));
@@ -9734,9 +9734,9 @@ fn retry_policy_case_231() {
 
 #[test]
 fn bearer_parser_case_231() {
-    let good = format!("Bearer tok_231");
-    let lower = format!("bearer tok_231");
-    let bad = format!("Basic tok_231");
+    let good = "Bearer tok_231".to_string();
+    let lower = "bearer tok_231".to_string();
+    let bad = "Basic tok_231".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_231"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_231"));
@@ -9776,9 +9776,9 @@ fn retry_policy_case_232() {
 
 #[test]
 fn bearer_parser_case_232() {
-    let good = format!("Bearer tok_232");
-    let lower = format!("bearer tok_232");
-    let bad = format!("Basic tok_232");
+    let good = "Bearer tok_232".to_string();
+    let lower = "bearer tok_232".to_string();
+    let bad = "Basic tok_232".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_232"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_232"));
@@ -9818,9 +9818,9 @@ fn retry_policy_case_233() {
 
 #[test]
 fn bearer_parser_case_233() {
-    let good = format!("Bearer tok_233");
-    let lower = format!("bearer tok_233");
-    let bad = format!("Basic tok_233");
+    let good = "Bearer tok_233".to_string();
+    let lower = "bearer tok_233".to_string();
+    let bad = "Basic tok_233".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_233"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_233"));
@@ -9860,9 +9860,9 @@ fn retry_policy_case_234() {
 
 #[test]
 fn bearer_parser_case_234() {
-    let good = format!("Bearer tok_234");
-    let lower = format!("bearer tok_234");
-    let bad = format!("Basic tok_234");
+    let good = "Bearer tok_234".to_string();
+    let lower = "bearer tok_234".to_string();
+    let bad = "Basic tok_234".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_234"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_234"));
@@ -9902,9 +9902,9 @@ fn retry_policy_case_235() {
 
 #[test]
 fn bearer_parser_case_235() {
-    let good = format!("Bearer tok_235");
-    let lower = format!("bearer tok_235");
-    let bad = format!("Basic tok_235");
+    let good = "Bearer tok_235".to_string();
+    let lower = "bearer tok_235".to_string();
+    let bad = "Basic tok_235".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_235"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_235"));
@@ -9944,9 +9944,9 @@ fn retry_policy_case_236() {
 
 #[test]
 fn bearer_parser_case_236() {
-    let good = format!("Bearer tok_236");
-    let lower = format!("bearer tok_236");
-    let bad = format!("Basic tok_236");
+    let good = "Bearer tok_236".to_string();
+    let lower = "bearer tok_236".to_string();
+    let bad = "Basic tok_236".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_236"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_236"));
@@ -9986,9 +9986,9 @@ fn retry_policy_case_237() {
 
 #[test]
 fn bearer_parser_case_237() {
-    let good = format!("Bearer tok_237");
-    let lower = format!("bearer tok_237");
-    let bad = format!("Basic tok_237");
+    let good = "Bearer tok_237".to_string();
+    let lower = "bearer tok_237".to_string();
+    let bad = "Basic tok_237".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_237"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_237"));
@@ -10028,9 +10028,9 @@ fn retry_policy_case_238() {
 
 #[test]
 fn bearer_parser_case_238() {
-    let good = format!("Bearer tok_238");
-    let lower = format!("bearer tok_238");
-    let bad = format!("Basic tok_238");
+    let good = "Bearer tok_238".to_string();
+    let lower = "bearer tok_238".to_string();
+    let bad = "Basic tok_238".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_238"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_238"));
@@ -10070,9 +10070,9 @@ fn retry_policy_case_239() {
 
 #[test]
 fn bearer_parser_case_239() {
-    let good = format!("Bearer tok_239");
-    let lower = format!("bearer tok_239");
-    let bad = format!("Basic tok_239");
+    let good = "Bearer tok_239".to_string();
+    let lower = "bearer tok_239".to_string();
+    let bad = "Basic tok_239".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_239"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_239"));
@@ -10112,9 +10112,9 @@ fn retry_policy_case_240() {
 
 #[test]
 fn bearer_parser_case_240() {
-    let good = format!("Bearer tok_240");
-    let lower = format!("bearer tok_240");
-    let bad = format!("Basic tok_240");
+    let good = "Bearer tok_240".to_string();
+    let lower = "bearer tok_240".to_string();
+    let bad = "Basic tok_240".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_240"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_240"));
@@ -10154,9 +10154,9 @@ fn retry_policy_case_241() {
 
 #[test]
 fn bearer_parser_case_241() {
-    let good = format!("Bearer tok_241");
-    let lower = format!("bearer tok_241");
-    let bad = format!("Basic tok_241");
+    let good = "Bearer tok_241".to_string();
+    let lower = "bearer tok_241".to_string();
+    let bad = "Basic tok_241".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_241"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_241"));
@@ -10196,9 +10196,9 @@ fn retry_policy_case_242() {
 
 #[test]
 fn bearer_parser_case_242() {
-    let good = format!("Bearer tok_242");
-    let lower = format!("bearer tok_242");
-    let bad = format!("Basic tok_242");
+    let good = "Bearer tok_242".to_string();
+    let lower = "bearer tok_242".to_string();
+    let bad = "Basic tok_242".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_242"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_242"));
@@ -10238,9 +10238,9 @@ fn retry_policy_case_243() {
 
 #[test]
 fn bearer_parser_case_243() {
-    let good = format!("Bearer tok_243");
-    let lower = format!("bearer tok_243");
-    let bad = format!("Basic tok_243");
+    let good = "Bearer tok_243".to_string();
+    let lower = "bearer tok_243".to_string();
+    let bad = "Basic tok_243".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_243"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_243"));
@@ -10280,9 +10280,9 @@ fn retry_policy_case_244() {
 
 #[test]
 fn bearer_parser_case_244() {
-    let good = format!("Bearer tok_244");
-    let lower = format!("bearer tok_244");
-    let bad = format!("Basic tok_244");
+    let good = "Bearer tok_244".to_string();
+    let lower = "bearer tok_244".to_string();
+    let bad = "Basic tok_244".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_244"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_244"));
@@ -10322,9 +10322,9 @@ fn retry_policy_case_245() {
 
 #[test]
 fn bearer_parser_case_245() {
-    let good = format!("Bearer tok_245");
-    let lower = format!("bearer tok_245");
-    let bad = format!("Basic tok_245");
+    let good = "Bearer tok_245".to_string();
+    let lower = "bearer tok_245".to_string();
+    let bad = "Basic tok_245".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_245"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_245"));
@@ -10364,9 +10364,9 @@ fn retry_policy_case_246() {
 
 #[test]
 fn bearer_parser_case_246() {
-    let good = format!("Bearer tok_246");
-    let lower = format!("bearer tok_246");
-    let bad = format!("Basic tok_246");
+    let good = "Bearer tok_246".to_string();
+    let lower = "bearer tok_246".to_string();
+    let bad = "Basic tok_246".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_246"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_246"));
@@ -10406,9 +10406,9 @@ fn retry_policy_case_247() {
 
 #[test]
 fn bearer_parser_case_247() {
-    let good = format!("Bearer tok_247");
-    let lower = format!("bearer tok_247");
-    let bad = format!("Basic tok_247");
+    let good = "Bearer tok_247".to_string();
+    let lower = "bearer tok_247".to_string();
+    let bad = "Basic tok_247".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_247"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_247"));
@@ -10448,9 +10448,9 @@ fn retry_policy_case_248() {
 
 #[test]
 fn bearer_parser_case_248() {
-    let good = format!("Bearer tok_248");
-    let lower = format!("bearer tok_248");
-    let bad = format!("Basic tok_248");
+    let good = "Bearer tok_248".to_string();
+    let lower = "bearer tok_248".to_string();
+    let bad = "Basic tok_248".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_248"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_248"));
@@ -10490,9 +10490,9 @@ fn retry_policy_case_249() {
 
 #[test]
 fn bearer_parser_case_249() {
-    let good = format!("Bearer tok_249");
-    let lower = format!("bearer tok_249");
-    let bad = format!("Basic tok_249");
+    let good = "Bearer tok_249".to_string();
+    let lower = "bearer tok_249".to_string();
+    let bad = "Basic tok_249".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_249"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_249"));
@@ -10532,9 +10532,9 @@ fn retry_policy_case_250() {
 
 #[test]
 fn bearer_parser_case_250() {
-    let good = format!("Bearer tok_250");
-    let lower = format!("bearer tok_250");
-    let bad = format!("Basic tok_250");
+    let good = "Bearer tok_250".to_string();
+    let lower = "bearer tok_250".to_string();
+    let bad = "Basic tok_250".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_250"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_250"));
@@ -10574,9 +10574,9 @@ fn retry_policy_case_251() {
 
 #[test]
 fn bearer_parser_case_251() {
-    let good = format!("Bearer tok_251");
-    let lower = format!("bearer tok_251");
-    let bad = format!("Basic tok_251");
+    let good = "Bearer tok_251".to_string();
+    let lower = "bearer tok_251".to_string();
+    let bad = "Basic tok_251".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_251"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_251"));
@@ -10616,9 +10616,9 @@ fn retry_policy_case_252() {
 
 #[test]
 fn bearer_parser_case_252() {
-    let good = format!("Bearer tok_252");
-    let lower = format!("bearer tok_252");
-    let bad = format!("Basic tok_252");
+    let good = "Bearer tok_252".to_string();
+    let lower = "bearer tok_252".to_string();
+    let bad = "Basic tok_252".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_252"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_252"));
@@ -10658,9 +10658,9 @@ fn retry_policy_case_253() {
 
 #[test]
 fn bearer_parser_case_253() {
-    let good = format!("Bearer tok_253");
-    let lower = format!("bearer tok_253");
-    let bad = format!("Basic tok_253");
+    let good = "Bearer tok_253".to_string();
+    let lower = "bearer tok_253".to_string();
+    let bad = "Basic tok_253".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_253"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_253"));
@@ -10700,9 +10700,9 @@ fn retry_policy_case_254() {
 
 #[test]
 fn bearer_parser_case_254() {
-    let good = format!("Bearer tok_254");
-    let lower = format!("bearer tok_254");
-    let bad = format!("Basic tok_254");
+    let good = "Bearer tok_254".to_string();
+    let lower = "bearer tok_254".to_string();
+    let bad = "Basic tok_254".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_254"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_254"));
@@ -10742,9 +10742,9 @@ fn retry_policy_case_255() {
 
 #[test]
 fn bearer_parser_case_255() {
-    let good = format!("Bearer tok_255");
-    let lower = format!("bearer tok_255");
-    let bad = format!("Basic tok_255");
+    let good = "Bearer tok_255".to_string();
+    let lower = "bearer tok_255".to_string();
+    let bad = "Basic tok_255".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_255"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_255"));
@@ -10784,9 +10784,9 @@ fn retry_policy_case_256() {
 
 #[test]
 fn bearer_parser_case_256() {
-    let good = format!("Bearer tok_256");
-    let lower = format!("bearer tok_256");
-    let bad = format!("Basic tok_256");
+    let good = "Bearer tok_256".to_string();
+    let lower = "bearer tok_256".to_string();
+    let bad = "Basic tok_256".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_256"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_256"));
@@ -10826,9 +10826,9 @@ fn retry_policy_case_257() {
 
 #[test]
 fn bearer_parser_case_257() {
-    let good = format!("Bearer tok_257");
-    let lower = format!("bearer tok_257");
-    let bad = format!("Basic tok_257");
+    let good = "Bearer tok_257".to_string();
+    let lower = "bearer tok_257".to_string();
+    let bad = "Basic tok_257".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_257"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_257"));
@@ -10868,9 +10868,9 @@ fn retry_policy_case_258() {
 
 #[test]
 fn bearer_parser_case_258() {
-    let good = format!("Bearer tok_258");
-    let lower = format!("bearer tok_258");
-    let bad = format!("Basic tok_258");
+    let good = "Bearer tok_258".to_string();
+    let lower = "bearer tok_258".to_string();
+    let bad = "Basic tok_258".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_258"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_258"));
@@ -10910,9 +10910,9 @@ fn retry_policy_case_259() {
 
 #[test]
 fn bearer_parser_case_259() {
-    let good = format!("Bearer tok_259");
-    let lower = format!("bearer tok_259");
-    let bad = format!("Basic tok_259");
+    let good = "Bearer tok_259".to_string();
+    let lower = "bearer tok_259".to_string();
+    let bad = "Basic tok_259".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_259"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_259"));
@@ -10952,9 +10952,9 @@ fn retry_policy_case_260() {
 
 #[test]
 fn bearer_parser_case_260() {
-    let good = format!("Bearer tok_260");
-    let lower = format!("bearer tok_260");
-    let bad = format!("Basic tok_260");
+    let good = "Bearer tok_260".to_string();
+    let lower = "bearer tok_260".to_string();
+    let bad = "Basic tok_260".to_string();
 
     assert_eq!(parse_bearer_auth(&good), Some("tok_260"));
     assert_eq!(parse_bearer_auth(&lower), Some("tok_260"));
@@ -10974,9 +10974,9 @@ async fn queue_matrix_case_1() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-1");
-    let r1 = format!("1-r1");
-    let r2 = format!("1-r2");
+    let sid = "session-1".to_string();
+    let r1 = "1-r1".to_string();
+    let r2 = "1-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11014,9 +11014,9 @@ async fn queue_matrix_case_2() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-2");
-    let r1 = format!("2-r1");
-    let r2 = format!("2-r2");
+    let sid = "session-2".to_string();
+    let r1 = "2-r1".to_string();
+    let r2 = "2-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11054,9 +11054,9 @@ async fn queue_matrix_case_3() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-3");
-    let r1 = format!("3-r1");
-    let r2 = format!("3-r2");
+    let sid = "session-3".to_string();
+    let r1 = "3-r1".to_string();
+    let r2 = "3-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11094,9 +11094,9 @@ async fn queue_matrix_case_4() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-4");
-    let r1 = format!("4-r1");
-    let r2 = format!("4-r2");
+    let sid = "session-4".to_string();
+    let r1 = "4-r1".to_string();
+    let r2 = "4-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11134,9 +11134,9 @@ async fn queue_matrix_case_5() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-5");
-    let r1 = format!("5-r1");
-    let r2 = format!("5-r2");
+    let sid = "session-5".to_string();
+    let r1 = "5-r1".to_string();
+    let r2 = "5-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11174,9 +11174,9 @@ async fn queue_matrix_case_6() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-6");
-    let r1 = format!("6-r1");
-    let r2 = format!("6-r2");
+    let sid = "session-6".to_string();
+    let r1 = "6-r1".to_string();
+    let r2 = "6-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11214,9 +11214,9 @@ async fn queue_matrix_case_7() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-7");
-    let r1 = format!("7-r1");
-    let r2 = format!("7-r2");
+    let sid = "session-7".to_string();
+    let r1 = "7-r1".to_string();
+    let r2 = "7-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11254,9 +11254,9 @@ async fn queue_matrix_case_8() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-8");
-    let r1 = format!("8-r1");
-    let r2 = format!("8-r2");
+    let sid = "session-8".to_string();
+    let r1 = "8-r1".to_string();
+    let r2 = "8-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11294,9 +11294,9 @@ async fn queue_matrix_case_9() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-9");
-    let r1 = format!("9-r1");
-    let r2 = format!("9-r2");
+    let sid = "session-9".to_string();
+    let r1 = "9-r1".to_string();
+    let r2 = "9-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11334,9 +11334,9 @@ async fn queue_matrix_case_10() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-10");
-    let r1 = format!("10-r1");
-    let r2 = format!("10-r2");
+    let sid = "session-10".to_string();
+    let r1 = "10-r1".to_string();
+    let r2 = "10-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11374,9 +11374,9 @@ async fn queue_matrix_case_11() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-11");
-    let r1 = format!("11-r1");
-    let r2 = format!("11-r2");
+    let sid = "session-11".to_string();
+    let r1 = "11-r1".to_string();
+    let r2 = "11-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11414,9 +11414,9 @@ async fn queue_matrix_case_12() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-12");
-    let r1 = format!("12-r1");
-    let r2 = format!("12-r2");
+    let sid = "session-12".to_string();
+    let r1 = "12-r1".to_string();
+    let r2 = "12-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11454,9 +11454,9 @@ async fn queue_matrix_case_13() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-13");
-    let r1 = format!("13-r1");
-    let r2 = format!("13-r2");
+    let sid = "session-13".to_string();
+    let r1 = "13-r1".to_string();
+    let r2 = "13-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11494,9 +11494,9 @@ async fn queue_matrix_case_14() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-14");
-    let r1 = format!("14-r1");
-    let r2 = format!("14-r2");
+    let sid = "session-14".to_string();
+    let r1 = "14-r1".to_string();
+    let r2 = "14-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11534,9 +11534,9 @@ async fn queue_matrix_case_15() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-15");
-    let r1 = format!("15-r1");
-    let r2 = format!("15-r2");
+    let sid = "session-15".to_string();
+    let r1 = "15-r1".to_string();
+    let r2 = "15-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11574,9 +11574,9 @@ async fn queue_matrix_case_16() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-16");
-    let r1 = format!("16-r1");
-    let r2 = format!("16-r2");
+    let sid = "session-16".to_string();
+    let r1 = "16-r1".to_string();
+    let r2 = "16-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11614,9 +11614,9 @@ async fn queue_matrix_case_17() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-17");
-    let r1 = format!("17-r1");
-    let r2 = format!("17-r2");
+    let sid = "session-17".to_string();
+    let r1 = "17-r1".to_string();
+    let r2 = "17-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11654,9 +11654,9 @@ async fn queue_matrix_case_18() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-18");
-    let r1 = format!("18-r1");
-    let r2 = format!("18-r2");
+    let sid = "session-18".to_string();
+    let r1 = "18-r1".to_string();
+    let r2 = "18-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11694,9 +11694,9 @@ async fn queue_matrix_case_19() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-19");
-    let r1 = format!("19-r1");
-    let r2 = format!("19-r2");
+    let sid = "session-19".to_string();
+    let r1 = "19-r1".to_string();
+    let r2 = "19-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11734,9 +11734,9 @@ async fn queue_matrix_case_20() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-20");
-    let r1 = format!("20-r1");
-    let r2 = format!("20-r2");
+    let sid = "session-20".to_string();
+    let r1 = "20-r1".to_string();
+    let r2 = "20-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11774,9 +11774,9 @@ async fn queue_matrix_case_21() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-21");
-    let r1 = format!("21-r1");
-    let r2 = format!("21-r2");
+    let sid = "session-21".to_string();
+    let r1 = "21-r1".to_string();
+    let r2 = "21-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11814,9 +11814,9 @@ async fn queue_matrix_case_22() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-22");
-    let r1 = format!("22-r1");
-    let r2 = format!("22-r2");
+    let sid = "session-22".to_string();
+    let r1 = "22-r1".to_string();
+    let r2 = "22-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11854,9 +11854,9 @@ async fn queue_matrix_case_23() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-23");
-    let r1 = format!("23-r1");
-    let r2 = format!("23-r2");
+    let sid = "session-23".to_string();
+    let r1 = "23-r1".to_string();
+    let r2 = "23-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11894,9 +11894,9 @@ async fn queue_matrix_case_24() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-24");
-    let r1 = format!("24-r1");
-    let r2 = format!("24-r2");
+    let sid = "session-24".to_string();
+    let r1 = "24-r1".to_string();
+    let r2 = "24-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11934,9 +11934,9 @@ async fn queue_matrix_case_25() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-25");
-    let r1 = format!("25-r1");
-    let r2 = format!("25-r2");
+    let sid = "session-25".to_string();
+    let r1 = "25-r1".to_string();
+    let r2 = "25-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -11974,9 +11974,9 @@ async fn queue_matrix_case_26() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-26");
-    let r1 = format!("26-r1");
-    let r2 = format!("26-r2");
+    let sid = "session-26".to_string();
+    let r1 = "26-r1".to_string();
+    let r2 = "26-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12014,9 +12014,9 @@ async fn queue_matrix_case_27() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-27");
-    let r1 = format!("27-r1");
-    let r2 = format!("27-r2");
+    let sid = "session-27".to_string();
+    let r1 = "27-r1".to_string();
+    let r2 = "27-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12054,9 +12054,9 @@ async fn queue_matrix_case_28() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-28");
-    let r1 = format!("28-r1");
-    let r2 = format!("28-r2");
+    let sid = "session-28".to_string();
+    let r1 = "28-r1".to_string();
+    let r2 = "28-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12094,9 +12094,9 @@ async fn queue_matrix_case_29() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-29");
-    let r1 = format!("29-r1");
-    let r2 = format!("29-r2");
+    let sid = "session-29".to_string();
+    let r1 = "29-r1".to_string();
+    let r2 = "29-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12134,9 +12134,9 @@ async fn queue_matrix_case_30() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-30");
-    let r1 = format!("30-r1");
-    let r2 = format!("30-r2");
+    let sid = "session-30".to_string();
+    let r1 = "30-r1".to_string();
+    let r2 = "30-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12174,9 +12174,9 @@ async fn queue_matrix_case_31() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-31");
-    let r1 = format!("31-r1");
-    let r2 = format!("31-r2");
+    let sid = "session-31".to_string();
+    let r1 = "31-r1".to_string();
+    let r2 = "31-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12214,9 +12214,9 @@ async fn queue_matrix_case_32() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-32");
-    let r1 = format!("32-r1");
-    let r2 = format!("32-r2");
+    let sid = "session-32".to_string();
+    let r1 = "32-r1".to_string();
+    let r2 = "32-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12254,9 +12254,9 @@ async fn queue_matrix_case_33() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-33");
-    let r1 = format!("33-r1");
-    let r2 = format!("33-r2");
+    let sid = "session-33".to_string();
+    let r1 = "33-r1".to_string();
+    let r2 = "33-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12294,9 +12294,9 @@ async fn queue_matrix_case_34() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-34");
-    let r1 = format!("34-r1");
-    let r2 = format!("34-r2");
+    let sid = "session-34".to_string();
+    let r1 = "34-r1".to_string();
+    let r2 = "34-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12334,9 +12334,9 @@ async fn queue_matrix_case_35() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-35");
-    let r1 = format!("35-r1");
-    let r2 = format!("35-r2");
+    let sid = "session-35".to_string();
+    let r1 = "35-r1".to_string();
+    let r2 = "35-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12374,9 +12374,9 @@ async fn queue_matrix_case_36() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-36");
-    let r1 = format!("36-r1");
-    let r2 = format!("36-r2");
+    let sid = "session-36".to_string();
+    let r1 = "36-r1".to_string();
+    let r2 = "36-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12414,9 +12414,9 @@ async fn queue_matrix_case_37() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-37");
-    let r1 = format!("37-r1");
-    let r2 = format!("37-r2");
+    let sid = "session-37".to_string();
+    let r1 = "37-r1".to_string();
+    let r2 = "37-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12454,9 +12454,9 @@ async fn queue_matrix_case_38() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-38");
-    let r1 = format!("38-r1");
-    let r2 = format!("38-r2");
+    let sid = "session-38".to_string();
+    let r1 = "38-r1".to_string();
+    let r2 = "38-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12494,9 +12494,9 @@ async fn queue_matrix_case_39() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-39");
-    let r1 = format!("39-r1");
-    let r2 = format!("39-r2");
+    let sid = "session-39".to_string();
+    let r1 = "39-r1".to_string();
+    let r2 = "39-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12534,9 +12534,9 @@ async fn queue_matrix_case_40() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-40");
-    let r1 = format!("40-r1");
-    let r2 = format!("40-r2");
+    let sid = "session-40".to_string();
+    let r1 = "40-r1".to_string();
+    let r2 = "40-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12574,9 +12574,9 @@ async fn queue_matrix_case_41() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-41");
-    let r1 = format!("41-r1");
-    let r2 = format!("41-r2");
+    let sid = "session-41".to_string();
+    let r1 = "41-r1".to_string();
+    let r2 = "41-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12614,9 +12614,9 @@ async fn queue_matrix_case_42() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-42");
-    let r1 = format!("42-r1");
-    let r2 = format!("42-r2");
+    let sid = "session-42".to_string();
+    let r1 = "42-r1".to_string();
+    let r2 = "42-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12654,9 +12654,9 @@ async fn queue_matrix_case_43() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-43");
-    let r1 = format!("43-r1");
-    let r2 = format!("43-r2");
+    let sid = "session-43".to_string();
+    let r1 = "43-r1".to_string();
+    let r2 = "43-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12694,9 +12694,9 @@ async fn queue_matrix_case_44() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-44");
-    let r1 = format!("44-r1");
-    let r2 = format!("44-r2");
+    let sid = "session-44".to_string();
+    let r1 = "44-r1".to_string();
+    let r2 = "44-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12734,9 +12734,9 @@ async fn queue_matrix_case_45() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-45");
-    let r1 = format!("45-r1");
-    let r2 = format!("45-r2");
+    let sid = "session-45".to_string();
+    let r1 = "45-r1".to_string();
+    let r2 = "45-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12774,9 +12774,9 @@ async fn queue_matrix_case_46() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-46");
-    let r1 = format!("46-r1");
-    let r2 = format!("46-r2");
+    let sid = "session-46".to_string();
+    let r1 = "46-r1".to_string();
+    let r2 = "46-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12814,9 +12814,9 @@ async fn queue_matrix_case_47() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-47");
-    let r1 = format!("47-r1");
-    let r2 = format!("47-r2");
+    let sid = "session-47".to_string();
+    let r1 = "47-r1".to_string();
+    let r2 = "47-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12854,9 +12854,9 @@ async fn queue_matrix_case_48() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-48");
-    let r1 = format!("48-r1");
-    let r2 = format!("48-r2");
+    let sid = "session-48".to_string();
+    let r1 = "48-r1".to_string();
+    let r2 = "48-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12894,9 +12894,9 @@ async fn queue_matrix_case_49() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-49");
-    let r1 = format!("49-r1");
-    let r2 = format!("49-r2");
+    let sid = "session-49".to_string();
+    let r1 = "49-r1".to_string();
+    let r2 = "49-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12934,9 +12934,9 @@ async fn queue_matrix_case_50() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-50");
-    let r1 = format!("50-r1");
-    let r2 = format!("50-r2");
+    let sid = "session-50".to_string();
+    let r1 = "50-r1".to_string();
+    let r2 = "50-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -12974,9 +12974,9 @@ async fn queue_matrix_case_51() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-51");
-    let r1 = format!("51-r1");
-    let r2 = format!("51-r2");
+    let sid = "session-51".to_string();
+    let r1 = "51-r1".to_string();
+    let r2 = "51-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13014,9 +13014,9 @@ async fn queue_matrix_case_52() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-52");
-    let r1 = format!("52-r1");
-    let r2 = format!("52-r2");
+    let sid = "session-52".to_string();
+    let r1 = "52-r1".to_string();
+    let r2 = "52-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13054,9 +13054,9 @@ async fn queue_matrix_case_53() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-53");
-    let r1 = format!("53-r1");
-    let r2 = format!("53-r2");
+    let sid = "session-53".to_string();
+    let r1 = "53-r1".to_string();
+    let r2 = "53-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13094,9 +13094,9 @@ async fn queue_matrix_case_54() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-54");
-    let r1 = format!("54-r1");
-    let r2 = format!("54-r2");
+    let sid = "session-54".to_string();
+    let r1 = "54-r1".to_string();
+    let r2 = "54-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13134,9 +13134,9 @@ async fn queue_matrix_case_55() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-55");
-    let r1 = format!("55-r1");
-    let r2 = format!("55-r2");
+    let sid = "session-55".to_string();
+    let r1 = "55-r1".to_string();
+    let r2 = "55-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13174,9 +13174,9 @@ async fn queue_matrix_case_56() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-56");
-    let r1 = format!("56-r1");
-    let r2 = format!("56-r2");
+    let sid = "session-56".to_string();
+    let r1 = "56-r1".to_string();
+    let r2 = "56-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13214,9 +13214,9 @@ async fn queue_matrix_case_57() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-57");
-    let r1 = format!("57-r1");
-    let r2 = format!("57-r2");
+    let sid = "session-57".to_string();
+    let r1 = "57-r1".to_string();
+    let r2 = "57-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13254,9 +13254,9 @@ async fn queue_matrix_case_58() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-58");
-    let r1 = format!("58-r1");
-    let r2 = format!("58-r2");
+    let sid = "session-58".to_string();
+    let r1 = "58-r1".to_string();
+    let r2 = "58-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13294,9 +13294,9 @@ async fn queue_matrix_case_59() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-59");
-    let r1 = format!("59-r1");
-    let r2 = format!("59-r2");
+    let sid = "session-59".to_string();
+    let r1 = "59-r1".to_string();
+    let r2 = "59-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13334,9 +13334,9 @@ async fn queue_matrix_case_60() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-60");
-    let r1 = format!("60-r1");
-    let r2 = format!("60-r2");
+    let sid = "session-60".to_string();
+    let r1 = "60-r1".to_string();
+    let r2 = "60-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13374,9 +13374,9 @@ async fn queue_matrix_case_61() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-61");
-    let r1 = format!("61-r1");
-    let r2 = format!("61-r2");
+    let sid = "session-61".to_string();
+    let r1 = "61-r1".to_string();
+    let r2 = "61-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13414,9 +13414,9 @@ async fn queue_matrix_case_62() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-62");
-    let r1 = format!("62-r1");
-    let r2 = format!("62-r2");
+    let sid = "session-62".to_string();
+    let r1 = "62-r1".to_string();
+    let r2 = "62-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13454,9 +13454,9 @@ async fn queue_matrix_case_63() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-63");
-    let r1 = format!("63-r1");
-    let r2 = format!("63-r2");
+    let sid = "session-63".to_string();
+    let r1 = "63-r1".to_string();
+    let r2 = "63-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13494,9 +13494,9 @@ async fn queue_matrix_case_64() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-64");
-    let r1 = format!("64-r1");
-    let r2 = format!("64-r2");
+    let sid = "session-64".to_string();
+    let r1 = "64-r1".to_string();
+    let r2 = "64-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13534,9 +13534,9 @@ async fn queue_matrix_case_65() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-65");
-    let r1 = format!("65-r1");
-    let r2 = format!("65-r2");
+    let sid = "session-65".to_string();
+    let r1 = "65-r1".to_string();
+    let r2 = "65-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13574,9 +13574,9 @@ async fn queue_matrix_case_66() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-66");
-    let r1 = format!("66-r1");
-    let r2 = format!("66-r2");
+    let sid = "session-66".to_string();
+    let r1 = "66-r1".to_string();
+    let r2 = "66-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13614,9 +13614,9 @@ async fn queue_matrix_case_67() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-67");
-    let r1 = format!("67-r1");
-    let r2 = format!("67-r2");
+    let sid = "session-67".to_string();
+    let r1 = "67-r1".to_string();
+    let r2 = "67-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13654,9 +13654,9 @@ async fn queue_matrix_case_68() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-68");
-    let r1 = format!("68-r1");
-    let r2 = format!("68-r2");
+    let sid = "session-68".to_string();
+    let r1 = "68-r1".to_string();
+    let r2 = "68-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13694,9 +13694,9 @@ async fn queue_matrix_case_69() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-69");
-    let r1 = format!("69-r1");
-    let r2 = format!("69-r2");
+    let sid = "session-69".to_string();
+    let r1 = "69-r1".to_string();
+    let r2 = "69-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13734,9 +13734,9 @@ async fn queue_matrix_case_70() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-70");
-    let r1 = format!("70-r1");
-    let r2 = format!("70-r2");
+    let sid = "session-70".to_string();
+    let r1 = "70-r1".to_string();
+    let r2 = "70-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13774,9 +13774,9 @@ async fn queue_matrix_case_71() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-71");
-    let r1 = format!("71-r1");
-    let r2 = format!("71-r2");
+    let sid = "session-71".to_string();
+    let r1 = "71-r1".to_string();
+    let r2 = "71-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13814,9 +13814,9 @@ async fn queue_matrix_case_72() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-72");
-    let r1 = format!("72-r1");
-    let r2 = format!("72-r2");
+    let sid = "session-72".to_string();
+    let r1 = "72-r1".to_string();
+    let r2 = "72-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13854,9 +13854,9 @@ async fn queue_matrix_case_73() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-73");
-    let r1 = format!("73-r1");
-    let r2 = format!("73-r2");
+    let sid = "session-73".to_string();
+    let r1 = "73-r1".to_string();
+    let r2 = "73-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13894,9 +13894,9 @@ async fn queue_matrix_case_74() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-74");
-    let r1 = format!("74-r1");
-    let r2 = format!("74-r2");
+    let sid = "session-74".to_string();
+    let r1 = "74-r1".to_string();
+    let r2 = "74-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13934,9 +13934,9 @@ async fn queue_matrix_case_75() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-75");
-    let r1 = format!("75-r1");
-    let r2 = format!("75-r2");
+    let sid = "session-75".to_string();
+    let r1 = "75-r1".to_string();
+    let r2 = "75-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -13974,9 +13974,9 @@ async fn queue_matrix_case_76() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-76");
-    let r1 = format!("76-r1");
-    let r2 = format!("76-r2");
+    let sid = "session-76".to_string();
+    let r1 = "76-r1".to_string();
+    let r2 = "76-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14014,9 +14014,9 @@ async fn queue_matrix_case_77() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-77");
-    let r1 = format!("77-r1");
-    let r2 = format!("77-r2");
+    let sid = "session-77".to_string();
+    let r1 = "77-r1".to_string();
+    let r2 = "77-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14054,9 +14054,9 @@ async fn queue_matrix_case_78() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-78");
-    let r1 = format!("78-r1");
-    let r2 = format!("78-r2");
+    let sid = "session-78".to_string();
+    let r1 = "78-r1".to_string();
+    let r2 = "78-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14094,9 +14094,9 @@ async fn queue_matrix_case_79() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-79");
-    let r1 = format!("79-r1");
-    let r2 = format!("79-r2");
+    let sid = "session-79".to_string();
+    let r1 = "79-r1".to_string();
+    let r2 = "79-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14134,9 +14134,9 @@ async fn queue_matrix_case_80() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-80");
-    let r1 = format!("80-r1");
-    let r2 = format!("80-r2");
+    let sid = "session-80".to_string();
+    let r1 = "80-r1".to_string();
+    let r2 = "80-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14174,9 +14174,9 @@ async fn queue_matrix_case_81() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-81");
-    let r1 = format!("81-r1");
-    let r2 = format!("81-r2");
+    let sid = "session-81".to_string();
+    let r1 = "81-r1".to_string();
+    let r2 = "81-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14214,9 +14214,9 @@ async fn queue_matrix_case_82() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-82");
-    let r1 = format!("82-r1");
-    let r2 = format!("82-r2");
+    let sid = "session-82".to_string();
+    let r1 = "82-r1".to_string();
+    let r2 = "82-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14254,9 +14254,9 @@ async fn queue_matrix_case_83() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-83");
-    let r1 = format!("83-r1");
-    let r2 = format!("83-r2");
+    let sid = "session-83".to_string();
+    let r1 = "83-r1".to_string();
+    let r2 = "83-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14294,9 +14294,9 @@ async fn queue_matrix_case_84() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-84");
-    let r1 = format!("84-r1");
-    let r2 = format!("84-r2");
+    let sid = "session-84".to_string();
+    let r1 = "84-r1".to_string();
+    let r2 = "84-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14334,9 +14334,9 @@ async fn queue_matrix_case_85() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-85");
-    let r1 = format!("85-r1");
-    let r2 = format!("85-r2");
+    let sid = "session-85".to_string();
+    let r1 = "85-r1".to_string();
+    let r2 = "85-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14374,9 +14374,9 @@ async fn queue_matrix_case_86() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-86");
-    let r1 = format!("86-r1");
-    let r2 = format!("86-r2");
+    let sid = "session-86".to_string();
+    let r1 = "86-r1".to_string();
+    let r2 = "86-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14414,9 +14414,9 @@ async fn queue_matrix_case_87() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-87");
-    let r1 = format!("87-r1");
-    let r2 = format!("87-r2");
+    let sid = "session-87".to_string();
+    let r1 = "87-r1".to_string();
+    let r2 = "87-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14454,9 +14454,9 @@ async fn queue_matrix_case_88() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-88");
-    let r1 = format!("88-r1");
-    let r2 = format!("88-r2");
+    let sid = "session-88".to_string();
+    let r1 = "88-r1".to_string();
+    let r2 = "88-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14494,9 +14494,9 @@ async fn queue_matrix_case_89() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-89");
-    let r1 = format!("89-r1");
-    let r2 = format!("89-r2");
+    let sid = "session-89".to_string();
+    let r1 = "89-r1".to_string();
+    let r2 = "89-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14534,9 +14534,9 @@ async fn queue_matrix_case_90() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-90");
-    let r1 = format!("90-r1");
-    let r2 = format!("90-r2");
+    let sid = "session-90".to_string();
+    let r1 = "90-r1".to_string();
+    let r2 = "90-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14574,9 +14574,9 @@ async fn queue_matrix_case_91() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-91");
-    let r1 = format!("91-r1");
-    let r2 = format!("91-r2");
+    let sid = "session-91".to_string();
+    let r1 = "91-r1".to_string();
+    let r2 = "91-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14614,9 +14614,9 @@ async fn queue_matrix_case_92() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-92");
-    let r1 = format!("92-r1");
-    let r2 = format!("92-r2");
+    let sid = "session-92".to_string();
+    let r1 = "92-r1".to_string();
+    let r2 = "92-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14654,9 +14654,9 @@ async fn queue_matrix_case_93() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-93");
-    let r1 = format!("93-r1");
-    let r2 = format!("93-r2");
+    let sid = "session-93".to_string();
+    let r1 = "93-r1".to_string();
+    let r2 = "93-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14694,9 +14694,9 @@ async fn queue_matrix_case_94() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-94");
-    let r1 = format!("94-r1");
-    let r2 = format!("94-r2");
+    let sid = "session-94".to_string();
+    let r1 = "94-r1".to_string();
+    let r2 = "94-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14734,9 +14734,9 @@ async fn queue_matrix_case_95() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-95");
-    let r1 = format!("95-r1");
-    let r2 = format!("95-r2");
+    let sid = "session-95".to_string();
+    let r1 = "95-r1".to_string();
+    let r2 = "95-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14774,9 +14774,9 @@ async fn queue_matrix_case_96() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-96");
-    let r1 = format!("96-r1");
-    let r2 = format!("96-r2");
+    let sid = "session-96".to_string();
+    let r1 = "96-r1".to_string();
+    let r2 = "96-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14814,9 +14814,9 @@ async fn queue_matrix_case_97() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-97");
-    let r1 = format!("97-r1");
-    let r2 = format!("97-r2");
+    let sid = "session-97".to_string();
+    let r1 = "97-r1".to_string();
+    let r2 = "97-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14854,9 +14854,9 @@ async fn queue_matrix_case_98() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-98");
-    let r1 = format!("98-r1");
-    let r2 = format!("98-r2");
+    let sid = "session-98".to_string();
+    let r1 = "98-r1".to_string();
+    let r2 = "98-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14894,9 +14894,9 @@ async fn queue_matrix_case_99() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-99");
-    let r1 = format!("99-r1");
-    let r2 = format!("99-r2");
+    let sid = "session-99".to_string();
+    let r1 = "99-r1".to_string();
+    let r2 = "99-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14934,9 +14934,9 @@ async fn queue_matrix_case_100() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-100");
-    let r1 = format!("100-r1");
-    let r2 = format!("100-r2");
+    let sid = "session-100".to_string();
+    let r1 = "100-r1".to_string();
+    let r2 = "100-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -14974,9 +14974,9 @@ async fn queue_matrix_case_101() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-101");
-    let r1 = format!("101-r1");
-    let r2 = format!("101-r2");
+    let sid = "session-101".to_string();
+    let r1 = "101-r1".to_string();
+    let r2 = "101-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15014,9 +15014,9 @@ async fn queue_matrix_case_102() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-102");
-    let r1 = format!("102-r1");
-    let r2 = format!("102-r2");
+    let sid = "session-102".to_string();
+    let r1 = "102-r1".to_string();
+    let r2 = "102-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15054,9 +15054,9 @@ async fn queue_matrix_case_103() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-103");
-    let r1 = format!("103-r1");
-    let r2 = format!("103-r2");
+    let sid = "session-103".to_string();
+    let r1 = "103-r1".to_string();
+    let r2 = "103-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15094,9 +15094,9 @@ async fn queue_matrix_case_104() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-104");
-    let r1 = format!("104-r1");
-    let r2 = format!("104-r2");
+    let sid = "session-104".to_string();
+    let r1 = "104-r1".to_string();
+    let r2 = "104-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15134,9 +15134,9 @@ async fn queue_matrix_case_105() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-105");
-    let r1 = format!("105-r1");
-    let r2 = format!("105-r2");
+    let sid = "session-105".to_string();
+    let r1 = "105-r1".to_string();
+    let r2 = "105-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15174,9 +15174,9 @@ async fn queue_matrix_case_106() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-106");
-    let r1 = format!("106-r1");
-    let r2 = format!("106-r2");
+    let sid = "session-106".to_string();
+    let r1 = "106-r1".to_string();
+    let r2 = "106-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15214,9 +15214,9 @@ async fn queue_matrix_case_107() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-107");
-    let r1 = format!("107-r1");
-    let r2 = format!("107-r2");
+    let sid = "session-107".to_string();
+    let r1 = "107-r1".to_string();
+    let r2 = "107-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15254,9 +15254,9 @@ async fn queue_matrix_case_108() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-108");
-    let r1 = format!("108-r1");
-    let r2 = format!("108-r2");
+    let sid = "session-108".to_string();
+    let r1 = "108-r1".to_string();
+    let r2 = "108-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15294,9 +15294,9 @@ async fn queue_matrix_case_109() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-109");
-    let r1 = format!("109-r1");
-    let r2 = format!("109-r2");
+    let sid = "session-109".to_string();
+    let r1 = "109-r1".to_string();
+    let r2 = "109-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15334,9 +15334,9 @@ async fn queue_matrix_case_110() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-110");
-    let r1 = format!("110-r1");
-    let r2 = format!("110-r2");
+    let sid = "session-110".to_string();
+    let r1 = "110-r1".to_string();
+    let r2 = "110-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15374,9 +15374,9 @@ async fn queue_matrix_case_111() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-111");
-    let r1 = format!("111-r1");
-    let r2 = format!("111-r2");
+    let sid = "session-111".to_string();
+    let r1 = "111-r1".to_string();
+    let r2 = "111-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15414,9 +15414,9 @@ async fn queue_matrix_case_112() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-112");
-    let r1 = format!("112-r1");
-    let r2 = format!("112-r2");
+    let sid = "session-112".to_string();
+    let r1 = "112-r1".to_string();
+    let r2 = "112-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15454,9 +15454,9 @@ async fn queue_matrix_case_113() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-113");
-    let r1 = format!("113-r1");
-    let r2 = format!("113-r2");
+    let sid = "session-113".to_string();
+    let r1 = "113-r1".to_string();
+    let r2 = "113-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15494,9 +15494,9 @@ async fn queue_matrix_case_114() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-114");
-    let r1 = format!("114-r1");
-    let r2 = format!("114-r2");
+    let sid = "session-114".to_string();
+    let r1 = "114-r1".to_string();
+    let r2 = "114-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15534,9 +15534,9 @@ async fn queue_matrix_case_115() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-115");
-    let r1 = format!("115-r1");
-    let r2 = format!("115-r2");
+    let sid = "session-115".to_string();
+    let r1 = "115-r1".to_string();
+    let r2 = "115-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15574,9 +15574,9 @@ async fn queue_matrix_case_116() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-116");
-    let r1 = format!("116-r1");
-    let r2 = format!("116-r2");
+    let sid = "session-116".to_string();
+    let r1 = "116-r1".to_string();
+    let r2 = "116-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15614,9 +15614,9 @@ async fn queue_matrix_case_117() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-117");
-    let r1 = format!("117-r1");
-    let r2 = format!("117-r2");
+    let sid = "session-117".to_string();
+    let r1 = "117-r1".to_string();
+    let r2 = "117-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15654,9 +15654,9 @@ async fn queue_matrix_case_118() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-118");
-    let r1 = format!("118-r1");
-    let r2 = format!("118-r2");
+    let sid = "session-118".to_string();
+    let r1 = "118-r1".to_string();
+    let r2 = "118-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15694,9 +15694,9 @@ async fn queue_matrix_case_119() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-119");
-    let r1 = format!("119-r1");
-    let r2 = format!("119-r2");
+    let sid = "session-119".to_string();
+    let r1 = "119-r1".to_string();
+    let r2 = "119-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15734,9 +15734,9 @@ async fn queue_matrix_case_120() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-120");
-    let r1 = format!("120-r1");
-    let r2 = format!("120-r2");
+    let sid = "session-120".to_string();
+    let r1 = "120-r1".to_string();
+    let r2 = "120-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15774,9 +15774,9 @@ async fn queue_matrix_case_121() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-121");
-    let r1 = format!("121-r1");
-    let r2 = format!("121-r2");
+    let sid = "session-121".to_string();
+    let r1 = "121-r1".to_string();
+    let r2 = "121-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15814,9 +15814,9 @@ async fn queue_matrix_case_122() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-122");
-    let r1 = format!("122-r1");
-    let r2 = format!("122-r2");
+    let sid = "session-122".to_string();
+    let r1 = "122-r1".to_string();
+    let r2 = "122-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15854,9 +15854,9 @@ async fn queue_matrix_case_123() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-123");
-    let r1 = format!("123-r1");
-    let r2 = format!("123-r2");
+    let sid = "session-123".to_string();
+    let r1 = "123-r1".to_string();
+    let r2 = "123-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15894,9 +15894,9 @@ async fn queue_matrix_case_124() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-124");
-    let r1 = format!("124-r1");
-    let r2 = format!("124-r2");
+    let sid = "session-124".to_string();
+    let r1 = "124-r1".to_string();
+    let r2 = "124-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15934,9 +15934,9 @@ async fn queue_matrix_case_125() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-125");
-    let r1 = format!("125-r1");
-    let r2 = format!("125-r2");
+    let sid = "session-125".to_string();
+    let r1 = "125-r1".to_string();
+    let r2 = "125-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -15974,9 +15974,9 @@ async fn queue_matrix_case_126() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-126");
-    let r1 = format!("126-r1");
-    let r2 = format!("126-r2");
+    let sid = "session-126".to_string();
+    let r1 = "126-r1".to_string();
+    let r2 = "126-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16014,9 +16014,9 @@ async fn queue_matrix_case_127() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-127");
-    let r1 = format!("127-r1");
-    let r2 = format!("127-r2");
+    let sid = "session-127".to_string();
+    let r1 = "127-r1".to_string();
+    let r2 = "127-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16054,9 +16054,9 @@ async fn queue_matrix_case_128() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-128");
-    let r1 = format!("128-r1");
-    let r2 = format!("128-r2");
+    let sid = "session-128".to_string();
+    let r1 = "128-r1".to_string();
+    let r2 = "128-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16094,9 +16094,9 @@ async fn queue_matrix_case_129() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-129");
-    let r1 = format!("129-r1");
-    let r2 = format!("129-r2");
+    let sid = "session-129".to_string();
+    let r1 = "129-r1".to_string();
+    let r2 = "129-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16134,9 +16134,9 @@ async fn queue_matrix_case_130() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-130");
-    let r1 = format!("130-r1");
-    let r2 = format!("130-r2");
+    let sid = "session-130".to_string();
+    let r1 = "130-r1".to_string();
+    let r2 = "130-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16174,9 +16174,9 @@ async fn queue_matrix_case_131() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-131");
-    let r1 = format!("131-r1");
-    let r2 = format!("131-r2");
+    let sid = "session-131".to_string();
+    let r1 = "131-r1".to_string();
+    let r2 = "131-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16214,9 +16214,9 @@ async fn queue_matrix_case_132() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-132");
-    let r1 = format!("132-r1");
-    let r2 = format!("132-r2");
+    let sid = "session-132".to_string();
+    let r1 = "132-r1".to_string();
+    let r2 = "132-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16254,9 +16254,9 @@ async fn queue_matrix_case_133() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-133");
-    let r1 = format!("133-r1");
-    let r2 = format!("133-r2");
+    let sid = "session-133".to_string();
+    let r1 = "133-r1".to_string();
+    let r2 = "133-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16294,9 +16294,9 @@ async fn queue_matrix_case_134() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-134");
-    let r1 = format!("134-r1");
-    let r2 = format!("134-r2");
+    let sid = "session-134".to_string();
+    let r1 = "134-r1".to_string();
+    let r2 = "134-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16334,9 +16334,9 @@ async fn queue_matrix_case_135() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-135");
-    let r1 = format!("135-r1");
-    let r2 = format!("135-r2");
+    let sid = "session-135".to_string();
+    let r1 = "135-r1".to_string();
+    let r2 = "135-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16374,9 +16374,9 @@ async fn queue_matrix_case_136() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-136");
-    let r1 = format!("136-r1");
-    let r2 = format!("136-r2");
+    let sid = "session-136".to_string();
+    let r1 = "136-r1".to_string();
+    let r2 = "136-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16414,9 +16414,9 @@ async fn queue_matrix_case_137() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-137");
-    let r1 = format!("137-r1");
-    let r2 = format!("137-r2");
+    let sid = "session-137".to_string();
+    let r1 = "137-r1".to_string();
+    let r2 = "137-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16454,9 +16454,9 @@ async fn queue_matrix_case_138() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-138");
-    let r1 = format!("138-r1");
-    let r2 = format!("138-r2");
+    let sid = "session-138".to_string();
+    let r1 = "138-r1".to_string();
+    let r2 = "138-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16494,9 +16494,9 @@ async fn queue_matrix_case_139() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-139");
-    let r1 = format!("139-r1");
-    let r2 = format!("139-r2");
+    let sid = "session-139".to_string();
+    let r1 = "139-r1".to_string();
+    let r2 = "139-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))
@@ -16534,9 +16534,9 @@ async fn queue_matrix_case_140() {
         default_timeout: Duration::from_secs(5),
     });
 
-    let sid = format!("session-140");
-    let r1 = format!("140-r1");
-    let r2 = format!("140-r2");
+    let sid = "session-140".to_string();
+    let r1 = "140-r1".to_string();
+    let r2 = "140-r2".to_string();
 
     queue
         .enqueue(&sid, &r1, Some(Duration::from_secs(5)))

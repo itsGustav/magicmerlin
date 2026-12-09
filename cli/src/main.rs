@@ -14,21 +14,6 @@ use clap_complete::aot::{
     generate, Bash as BashShell, Elvish as ElvishShell, Fish as FishShell,
     PowerShell as PowerShellShell, Zsh as ZshShell,
 };
-#[allow(unused_imports)]
-use crossterm::{
-    event::{self, Event, KeyCode, KeyEventKind},
-    terminal::{disable_raw_mode, enable_raw_mode, EnterAlternateScreen, LeaveAlternateScreen},
-    ExecutableCommand,
-};
-#[allow(unused_imports)]
-use ratatui::{
-    backend::CrosstermBackend,
-    layout::{Constraint, Direction, Layout, Rect},
-    style::{Color, Modifier, Style},
-    text::{Line, Span},
-    widgets::{Block, Borders, List, ListItem, Paragraph, Tabs},
-    Frame, Terminal,
-};
 use reqwest::Client;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
@@ -1653,17 +1638,12 @@ fn emit_completion(shell: Shell) {
     }
 }
 
-fn run_tui_stub() -> Result<()> {
-    println!("MagicMerlin TUI — Agents | Sessions | Cron | Logs");
-    println!("Press q then Enter to quit.");
-    loop {
-        let mut line = String::new();
-        io::stdin().read_line(&mut line)?;
-        if line.trim() == "q" {
-            break;
-        }
-    }
-    Ok(())
+// ── TUI module ─────────────────────────────────────────────────────────
+
+mod tui;
+
+async fn run_tui(app: &App) -> Result<()> {
+    tui::run_tui(app).await
 }
 
 // ── Main ────────────────────────────────────────────────────────────
@@ -1771,7 +1751,7 @@ async fn main() -> Result<()> {
             })?;
         }
 
-        Command::Tui => run_tui_stub()?,
+        Command::Tui => run_tui(&app).await?,
         Command::Completion { shell } => emit_completion(*shell),
 
         // 26. version
